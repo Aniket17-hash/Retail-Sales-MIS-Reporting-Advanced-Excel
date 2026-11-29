@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,Region,Salesperson,Product_ID,Quantity,Unit_Price,Discount_Rate,Sales_Channel
+ORD00001,2025-11-24,Mumbai,Meera Kulkarni,P002,1,1850,0.08,Online
+ORD00002,2025-02-22,Kolhapur,Isha Deshmukh,P011,4,1250,0.0,Online
+ORD00003,2025-01-16,Kolhapur,Meera Kulkarni,P002,1,1850,0.0,Corporate
+ORD00004,2025-11-29,Nagpur,Kabir Joshi,P012,2,220,0.05,Retail Store
+ORD00005,2025-01-04,Nashik,Rohan Patil,P013,4,160,0.12,Online
+ORD00006,2025-04-21,Nagpur,Aarav Shah,P013,2,160,0.0,Retail Store
+ORD00007,2025-06-26,Nagpur,Kabir Joshi,P010,1,6200,0.0,Online
+ORD00008,2025-07-13,Kolhapur,Meera Kulkarni,P002,3,1850,0.1,Corporate
+ORD00009,2025-02-05,Pune,Meera Kulkarni,P001,3,650,0.08,Online
+ORD00010,2025-07-14,Mumbai,Rohan Patil,P005,2,14500,0.1,Retail Store
+ORD00011,2025-04-18,Kolhapur,Sana Khan,P011,1,1250,0.0,Online
+ORD00012,2025-10-01,Nagpur,Rohan Patil,P012,1,220,0.15,Corporate
+ORD00013,2025-12-19,Pune,Meera Kulkarni,P009,1,7800,0.1,Online
+ORD00014,2025-06-11,Kolhapur,Sana Khan,P007,1,2400,0.05,Retail Store
+ORD00015,2025-04-19,Mumbai,Rohan Patil,P011,2,1250,0.15,Online
+ORD00016,2025-05-07,Kolhapur,Isha Deshmukh,P012,3,220,0.08,Corporate
+ORD00017,2025-07-24,Kolhapur,Isha Deshmukh,P006,1,3200,0.02,Online
+ORD00018,2025-01-25,Nagpur,Kabir Joshi,P014,1,390,0.02,Online
+ORD00019,2025-07-17,Kolhapur,Rohan Patil,P007,3,2400,0.15,Corporate
+ORD00020,2025-01-06,Nashik,Aarav Shah,P011,3,1250,0.08,Retail Store
+ORD00021,2025-08-11,Kolhapur,Meera Kulkarni,P003,2,1450,0.08,Corporate
+ORD00022,2025-02-24,Mumbai,Rohan Patil,P014,3,390,0.05,Online
+ORD00023,2025-10-04,Kolhapur,Rohan Patil,P013,6,160,0.0,Retail Store
+ORD00024,2025-01-10,Mumbai,Aarav Shah,P002,6,1850,0.08,Online
+ORD00025,2025-10-18,Pune,Kabir Joshi,P002,1,1850,0.15,Online
+ORD00026,2025-03-07,Nashik,Kabir Joshi,P011,2,1250,0.02,Corporate
+ORD00027,2025-08-05,Nashik,Isha Deshmukh,P004,6,950,0.05,Corporate
+ORD00028,2025-11-29,Pune,Meera Kulkarni,P006,2,3200,0.15,Online
+ORD00029,2025-02-02,Kolhapur,Meera Kulkarni,P006,1,3200,0.05,Online
+ORD00030,2025-02-06,Pune,Aarav Shah,P012,3,220,0.05,Retail Store
+ORD00031,2025-02-06,Mumbai,Kabir Joshi,P009,1,7800,0.15,Online
+ORD00032,2025-10-20,Nagpur,Meera Kulkarni,P010,2,6200,0.15,Online
+ORD00033,2025-02-19,Nagpur,Isha Deshmukh,P011,2,1250,0.12,Corporate
+ORD00034,2025-01-28,Pune,Isha Deshmukh,P011,3,1250,0.0,Corporate
+ORD00035,2025-06-23,Mumbai,Meera Kulkarni,P013,5,160,0.05,Corporate
+ORD00036,2025-08-18,Nagpur,Meera Kulkarni,P003,2,1450,0.08,Online
+ORD00037,2025-08-15,Pune,Sana Khan,P013,5,160,0.0,Corporate
+ORD00038,2025-01-08,Mumbai,Isha Deshmukh,P002,6,1850,0.05,Retail Store
+ORD00039,2025-09-04,Mumbai,Isha Deshmukh,P004,5,950,0.0,Online
+ORD00040,2025-07-19,Nashik,Isha Deshmukh,P005,6,14500,0.15,Corporate
+ORD00041,2025-10-12,Mumbai,Rohan Patil,P011,3,1250,0.02,Online
+ORD00042,2025-01-30,Nashik,Aarav Shah,P010,4,6200,0.0,Online
+ORD00043,2025-10-27,Pune,Kabir Joshi,P008,2,1800,0.02,Online
+ORD00044,2025-04-06,Nagpur,Aarav Shah,P002,3,1850,0.05,Corporate
+ORD00045,2025-05-07,Nagpur,Sana Khan,P010,3,6200,0.0,Corporate
+ORD00046,2025-10-17,Mumbai,Sana Khan,P009,2,7800,0.08,Corporate
+ORD00047,2025-06-10,Nashik,Isha Deshmukh,P004,1,950,0.02,Retail Store
+ORD00048,2025-02-07,Pune,Kabir Joshi,P001,2,650,0.0,Online
+ORD00049,2025-09-17,Pune,Meera Kulkarni,P005,1,14500,0.1,Retail Store
+ORD00050,2025-05-26,Kolhapur,Sana Khan,P003,2,1450,0.08,Corporate
+ORD00051,2025-01-05,Pune,Meera Kulkarni,P011,4,1250,0.08,Retail Store
+ORD00052,2025-03-01,Nashik,Rohan Patil,P015,1,2100,0.02,Corporate
+ORD00053,2025-04-18,Kolhapur,Isha Deshmukh,P012,2,220,0.08,Retail Store
+ORD00054,2025-01-27,Pune,Aarav Shah,P002,3,1850,0.08,Retail Store
+ORD00055,2025-03-08,Nagpur,Kabir Joshi,P011,8,1250,0.02,Corporate
+ORD00056,2025-08-07,Mumbai,Kabir Joshi,P009,1,7800,0.0,Online
+ORD00057,2025-07-09,Mumbai,Aarav Shah,P010,3,6200,0.12,Retail Store
+ORD00058,2025-07-06,Nashik,Meera Kulkarni,P015,6,2100,0.0,Corporate
+ORD00059,2025-05-08,Kolhapur,Sana Khan,P011,1,1250,0.12,Online
+ORD00060,2025-05-02,Nagpur,Aarav Shah,P014,1,390,0.02,Online
+ORD00061,2025-06-20,Nashik,Meera Kulkarni,P013,6,160,0.05,Corporate
+ORD00062,2025-02-25,Mumbai,Meera Kulkarni,P007,5,2400,0.15,Retail Store
+ORD00063,2025-06-29,Mumbai,Aarav Shah,P005,4,14500,0.05,Corporate
+ORD00064,2025-04-09,Nashik,Rohan Patil,P007,2,2400,0.0,Corporate
+ORD00065,2025-09-18,Pune,Aarav Shah,P007,3,2400,0.1,Retail Store
+ORD00066,2025-04-02,Pune,Aarav Shah,P010,8,6200,0.08,Corporate
+ORD00067,2025-08-11,Nagpur,Kabir Joshi,P006,3,3200,0.1,Corporate
+ORD00068,2025-03-01,Nashik,Aarav Shah,P007,5,2400,0.05,Corporate
+ORD00069,2025-08-12,Nashik,Isha Deshmukh,P001,2,650,0.05,Online
+ORD00070,2025-12-07,Pune,Sana Khan,P015,2,2100,0.1,Retail Store
+ORD00071,2025-09-17,Nagpur,Sana Khan,P005,3,14500,0.1,Retail Store
+ORD00072,2025-10-11,Mumbai,Kabir Joshi,P003,1,1450,0.12,Corporate
+ORD00073,2025-06-04,Nashik,Rohan Patil,P007,2,2400,0.0,Online
+ORD00074,2025-08-09,Nagpur,Isha Deshmukh,P013,3,160,0.1,Retail Store
+ORD00075,2025-12-12,Pune,Rohan Patil,P004,2,950,0.02,Corporate
+ORD00076,2025-12-06,Mumbai,Sana Khan,P011,3,1250,0.0,Retail Store
+ORD00077,2025-04-26,Pune,Meera Kulkarni,P013,1,160,0.0,Retail Store
+ORD00078,2025-11-09,Nagpur,Sana Khan,P014,4,390,0.15,Corporate
+ORD00079,2025-04-10,Nagpur,Meera Kulkarni,P012,3,220,0.15,Online
+ORD00080,2025-12-02,Nagpur,Meera Kulkarni,P012,1,220,0.0,Online
+ORD00081,2025-12-23,Pune,Isha Deshmukh,P009,2,7800,0.05,Online
+ORD00082,2025-08-26,Nagpur,Kabir Joshi,P011,2,1250,0.1,Corporate
+ORD00083,2025-09-16,Mumbai,Sana Khan,P007,5,2400,0.15,Retail Store
+ORD00084,2025-08-19,Kolhapur,Isha Deshmukh,P005,4,14500,0.08,Corporate
+ORD00085,2025-05-03,Mumbai,Rohan Patil,P005,2,14500,0.08,Retail Store
+ORD00086,2025-06-13,Mumbai,Meera Kulkarni,P015,2,2100,0.02,Retail Store
+ORD00087,2025-12-22,Nagpur,Isha Deshmukh,P003,3,1450,0.0,Retail Store
+ORD00088,2025-10-05,Nagpur,Isha Deshmukh,P008,2,1800,0.05,Corporate
+ORD00089,2025-12-23,Nagpur,Aarav Shah,P001,5,650,0.12,Retail Store
+ORD00090,2025-06-02,Kolhapur,Sana Khan,P013,2,160,0.12,Corporate
+ORD00091,2025-10-07,Nagpur,Meera Kulkarni,P013,3,160,0.05,Retail Store
+ORD00092,2025-08-12,Nagpur,Sana Khan,P008,1,1800,0.1,Online
+ORD00093,2025-08-28,Nagpur,Kabir Joshi,P015,1,2100,0.0,Corporate
+ORD00094,2025-12-06,Mumbai,Isha Deshmukh,P001,1,650,0.12,Online
+ORD00095,2025-01-26,Nagpur,Rohan Patil,P005,2,14500,0.05,Retail Store
+ORD00096,2025-07-14,Nashik,Aarav Shah,P005,4,14500,0.12,Retail Store
+ORD00097,2025-01-10,Mumbai,Sana Khan,P012,2,220,0.1,Online
+ORD00098,2025-11-30,Mumbai,Aarav Shah,P001,4,650,0.05,Corporate
+ORD00099,2025-03-20,Kolhapur,Meera Kulkarni,P004,1,950,0.0,Retail Store
+ORD00100,2025-12-25,Kolhapur,Kabir Joshi,P005,4,14500,0.02,Corporate
+ORD00101,2025-02-28,Pune,Kabir Joshi,P013,4,160,0.08,Online
+ORD00102,2025-06-09,Nagpur,Sana Khan,P010,3,6200,0.12,Online
+ORD00103,2025-02-08,Pune,Sana Khan,P010,3,6200,0.05,Retail Store
+ORD00104,2025-12-17,Nashik,Kabir Joshi,P010,4,6200,0.0,Retail Store
+ORD00105,2025-12-05,Pune,Isha Deshmukh,P006,1,3200,0.1,Retail Store
+ORD00106,2025-02-24,Mumbai,Isha Deshmukh,P007,8,2400,0.15,Online
+ORD00107,2025-09-25,Nagpur,Isha Deshmukh,P011,1,1250,0.15,Corporate
+ORD00108,2025-10-31,Pune,Rohan Patil,P005,2,14500,0.05,Retail Store
+ORD00109,2025-05-05,Nashik,Aarav Shah,P013,2,160,0.12,Retail Store
+ORD00110,2025-06-16,Nashik,Rohan Patil,P003,2,1450,0.1,Retail Store
+ORD00111,2025-11-02,Kolhapur,Meera Kulkarni,P012,5,220,0.0,Online
+ORD00112,2025-05-04,Nagpur,Sana Khan,P012,2,220,0.05,Corporate
+ORD00113,2025-09-09,Nashik,Meera Kulkarni,P008,4,1800,0.0,Retail Store
+ORD00114,2025-12-21,Nagpur,Kabir Joshi,P004,2,950,0.1,Corporate
+ORD00115,2025-06-26,Nashik,Sana Khan,P007,10,2400,0.1,Retail Store
+ORD00116,2025-05-19,Mumbai,Rohan Patil,P005,1,14500,0.0,Online
+ORD00117,2025-10-02,Mumbai,Sana Khan,P013,3,160,0.05,Retail Store
+ORD00118,2025-05-22,Pune,Meera Kulkarni,P012,3,220,0.08,Retail Store
+ORD00119,2025-04-27,Kolhapur,Meera Kulkarni,P006,1,3200,0.0,Retail Store
+ORD00120,2025-01-24,Nagpur,Aarav Shah,P001,3,650,0.02,Online
+ORD00121,2025-10-21,Nashik,Meera Kulkarni,P005,2,14500,0.15,Online
+ORD00122,2025-05-10,Nagpur,Isha Deshmukh,P014,2,390,0.0,Online
+ORD00123,2025-10-23,Mumbai,Kabir Joshi,P011,3,1250,0.02,Retail Store
+ORD00124,2025-02-13,Kolhapur,Kabir Joshi,P004,1,950,0.12,Corporate
+ORD00125,2025-04-26,Nagpur,Rohan Patil,P013,2,160,0.15,Corporate
+ORD00126,2025-08-08,Kolhapur,Sana Khan,P005,3,14500,0.0,Online
+ORD00127,2025-04-17,Mumbai,Meera Kulkarni,P011,1,1250,0.0,Online
+ORD00128,2025-10-10,Nagpur,Sana Khan,P002,1,1850,0.12,Corporate
+ORD00129,2025-08-29,Nashik,Sana Khan,P005,1,14500,0.08,Retail Store
+ORD00130,2025-02-06,Kolhapur,Sana Khan,P011,1,1250,0.08,Online
+ORD00131,2025-08-06,Nashik,Meera Kulkarni,P002,2,1850,0.02,Online
+ORD00132,2025-01-31,Nagpur,Aarav Shah,P003,4,1450,0.08,Retail Store
+ORD00133,2025-12-19,Kolhapur,Kabir Joshi,P005,3,14500,0.08,Retail Store
+ORD00134,2025-08-13,Nashik,Kabir Joshi,P002,3,1850,0.12,Retail Store
+ORD00135,2025-01-14,Nashik,Kabir Joshi,P002,1,1850,0.0,Online
+ORD00136,2025-03-31,Nashik,Meera Kulkarni,P008,2,1800,0.15,Corporate
+ORD00137,2025-08-12,Nagpur,Rohan Patil,P011,4,1250,0.0,Retail Store
+ORD00138,2025-06-20,Nashik,Isha Deshmukh,P006,3,3200,0.02,Corporate
+ORD00139,2025-09-11,Kolhapur,Aarav Shah,P005,3,14500,0.12,Retail Store
+ORD00140,2025-02-15,Nagpur,Kabir Joshi,P006,1,3200,0.0,Online
+ORD00141,2025-12-03,Pune,Meera Kulkarni,P014,2,390,0.12,Corporate
+ORD00142,2025-07-05,Pune,Meera Kulkarni,P010,4,6200,0.15,Retail Store
+ORD00143,2025-10-09,Nagpur,Aarav Shah,P003,6,1450,0.15,Online
+ORD00144,2025-11-19,Nashik,Kabir Joshi,P010,4,6200,0.02,Online
+ORD00145,2025-10-10,Nagpur,Aarav Shah,P007,1,2400,0.0,Corporate
+ORD00146,2025-03-20,Kolhapur,Sana Khan,P008,6,1800,0.08,Retail Store
+ORD00147,2025-08-01,Mumbai,Isha Deshmukh,P014,2,390,0.15,Corporate
+ORD00148,2025-03-16,Pune,Rohan Patil,P007,1,2400,0.02,Retail Store
+ORD00149,2025-06-24,Pune,Rohan Patil,P015,4,2100,0.08,Corporate
+ORD00150,2025-06-02,Mumbai,Isha Deshmukh,P014,3,390,0.15,Corporate
+ORD00151,2025-09-05,Nagpur,Rohan Patil,P006,2,3200,0.12,Online
+ORD00152,2025-12-24,Nagpur,Aarav Shah,P004,3,950,0.05,Retail Store
+ORD00153,2025-08-31,Nagpur,Sana Khan,P012,6,220,0.12,Corporate
+ORD00154,2025-03-19,Kolhapur,Kabir Joshi,P008,8,1800,0.02,Retail Store
+ORD00155,2025-02-21,Kolhapur,Isha Deshmukh,P014,5,390,0.0,Online
+ORD00156,2025-03-15,Pune,Isha Deshmukh,P007,5,2400,0.02,Retail Store
+ORD00157,2025-06-23,Nashik,Sana Khan,P010,3,6200,0.0,Corporate
+ORD00158,2025-07-14,Kolhapur,Aarav Shah,P006,3,3200,0.15,Corporate
+ORD00159,2025-02-05,Mumbai,Sana Khan,P004,3,950,0.08,Online
+ORD00160,2025-08-11,Nagpur,Meera Kulkarni,P002,4,1850,0.0,Corporate
+ORD00161,2025-06-03,Pune,Rohan Patil,P015,1,2100,0.1,Retail Store
+ORD00162,2025-07-11,Kolhapur,Sana Khan,P007,1,2400,0.12,Online
+ORD00163,2025-03-29,Kolhapur,Sana Khan,P003,1,1450,0.12,Online
+ORD00164,2025-09-12,Nagpur,Sana Khan,P015,3,2100,0.05,Retail Store
+ORD00165,2025-08-24,Nashik,Sana Khan,P005,3,14500,0.15,Corporate
+ORD00166,2025-03-22,Kolhapur,Rohan Patil,P002,2,1850,0.1,Corporate
+ORD00167,2025-08-06,Mumbai,Isha Deshmukh,P012,1,220,0.08,Retail Store
+ORD00168,2025-02-24,Kolhapur,Rohan Patil,P004,2,950,0.1,Corporate
+ORD00169,2025-06-01,Nashik,Aarav Shah,P001,8,650,0.12,Corporate
+ORD00170,2025-12-18,Kolhapur,Sana Khan,P013,4,160,0.0,Retail Store
+ORD00171,2025-05-27,Mumbai,Sana Khan,P013,4,160,0.1,Online
+ORD00172,2025-11-14,Pune,Sana Khan,P005,3,14500,0.02,Corporate
+ORD00173,2025-01-21,Kolhapur,Rohan Patil,P005,4,14500,0.0,Corporate
+ORD00174,2025-03-09,Nagpur,Meera Kulkarni,P002,6,1850,0.1,Online
+ORD00175,2025-03-09,Kolhapur,Kabir Joshi,P013,2,160,0.1,Retail Store
+ORD00176,2025-03-26,Nashik,Sana Khan,P005,6,14500,0.15,Retail Store
+ORD00177,2025-02-28,Mumbai,Sana Khan,P008,8,1800,0.02,Corporate
+ORD00178,2025-12-12,Pune,Isha Deshmukh,P007,8,2400,0.1,Online
+ORD00179,2025-05-16,Nashik,Kabir Joshi,P009,1,7800,0.1,Retail Store
+ORD00180,2025-11-23,Nagpur,Aarav Shah,P006,1,3200,0.05,Corporate
+ORD00181,2025-10-15,Pune,Sana Khan,P006,6,3200,0.05,Retail Store
+ORD00182,2025-12-25,Mumbai,Aarav Shah,P005,3,14500,0.0,Online
+ORD00183,2025-06-05,Kolhapur,Meera Kulkarni,P008,1,1800,0.05,Retail Store
+ORD00184,2025-08-21,Kolhapur,Sana Khan,P006,3,3200,0.12,Corporate
+ORD00185,2025-03-21,Nagpur,Kabir Joshi,P015,2,2100,0.0,Retail Store
+ORD00186,2025-05-24,Nagpur,Isha Deshmukh,P001,3,650,0.05,Online
+ORD00187,2025-07-05,Kolhapur,Sana Khan,P002,10,1850,0.1,Retail Store
+ORD00188,2025-02-01,Nagpur,Aarav Shah,P007,1,2400,0.0,Corporate
+ORD00189,2025-04-19,Pune,Rohan Patil,P011,3,1250,0.0,Online
+ORD00190,2025-03-06,Kolhapur,Meera Kulkarni,P013,3,160,0.0,Corporate
+ORD00191,2025-04-21,Mumbai,Kabir Joshi,P014,5,390,0.1,Online
+ORD00192,2025-05-22,Kolhapur,Rohan Patil,P014,10,390,0.02,Online
+ORD00193,2025-02-26,Pune,Rohan Patil,P011,5,1250,0.02,Online
+ORD00194,2025-10-29,Pune,Meera Kulkarni,P006,1,3200,0.08,Corporate
+ORD00195,2025-08-04,Nagpur,Isha Deshmukh,P009,1,7800,0.0,Retail Store
+ORD00196,2025-09-20,Kolhapur,Aarav Shah,P010,1,6200,0.05,Corporate
+ORD00197,2025-12-04,Pune,Isha Deshmukh,P009,2,7800,0.0,Retail Store
+ORD00198,2025-08-07,Pune,Aarav Shah,P011,1,1250,0.15,Retail Store
+ORD00199,2025-11-08,Kolhapur,Sana Khan,P003,1,1450,0.08,Corporate
+ORD00200,2025-10-08,Nagpur,Kabir Joshi,P012,2,220,0.08,Corporate
+ORD00201,2025-08-09,Kolhapur,Sana Khan,P002,4,1850,0.0,Online
+ORD00202,2025-08-09,Nashik,Isha Deshmukh,P008,5,1800,0.12,Retail Store
+ORD00203,2025-08-01,Nashik,Sana Khan,P012,1,220,0.12,Retail Store
+ORD00204,2025-07-11,Pune,Aarav Shah,P003,3,1450,0.15,Online
+ORD00205,2025-02-17,Mumbai,Kabir Joshi,P007,1,2400,0.1,Online
+ORD00206,2025-10-28,Nagpur,Rohan Patil,P009,3,7800,0.0,Corporate
+ORD00207,2025-08-05,Nashik,Kabir Joshi,P014,6,390,0.0,Retail Store
+ORD00208,2025-06-30,Mumbai,Sana Khan,P002,3,1850,0.05,Retail Store
+ORD00209,2025-04-25,Pune,Rohan Patil,P014,1,390,0.1,Corporate
+ORD00210,2025-04-26,Kolhapur,Sana Khan,P013,2,160,0.0,Corporate
+ORD00211,2025-05-17,Nashik,Rohan Patil,P001,1,650,0.08,Online
+ORD00212,2025-04-03,Pune,Meera Kulkarni,P014,1,390,0.12,Corporate
+ORD00213,2025-11-21,Nagpur,Isha Deshmukh,P001,1,650,0.05,Retail Store
+ORD00214,2025-06-24,Kolhapur,Kabir Joshi,P003,2,1450,0.1,Online
+ORD00215,2025-01-27,Pune,Rohan Patil,P003,1,1450,0.0,Retail Store
+ORD00216,2025-12-05,Nagpur,Rohan Patil,P007,2,2400,0.15,Online
+ORD00217,2025-09-20,Nashik,Sana Khan,P002,2,1850,0.0,Corporate
+ORD00218,2025-10-31,Pune,Meera Kulkarni,P008,2,1800,0.08,Retail Store
+ORD00219,2025-11-03,Mumbai,Meera Kulkarni,P001,1,650,0.08,Retail Store
+ORD00220,2025-05-29,Nagpur,Meera Kulkarni,P006,1,3200,0.15,Online
+ORD00221,2025-07-14,Pune,Isha Deshmukh,P009,3,7800,0.1,Corporate
+ORD00222,2025-01-22,Nashik,Kabir Joshi,P007,1,2400,0.0,Retail Store
+ORD00223,2025-10-21,Nashik,Aarav Shah,P007,3,2400,0.12,Retail Store
+ORD00224,2025-01-11,Nashik,Aarav Shah,P006,1,3200,0.15,Retail Store
+ORD00225,2025-02-24,Kolhapur,Aarav Shah,P004,2,950,0.12,Retail Store
+ORD00226,2025-06-08,Mumbai,Aarav Shah,P012,2,220,0.1,Corporate
+ORD00227,2025-11-21,Nashik,Rohan Patil,P002,2,1850,0.05,Corporate
+ORD00228,2025-11-27,Mumbai,Rohan Patil,P014,1,390,0.0,Online
+ORD00229,2025-03-30,Mumbai,Sana Khan,P010,1,6200,0.0,Retail Store
+ORD00230,2025-08-26,Kolhapur,Sana Khan,P013,3,160,0.15,Corporate
+ORD00231,2025-11-16,Mumbai,Isha Deshmukh,P006,5,3200,0.1,Online
+ORD00232,2025-08-29,Kolhapur,Aarav Shah,P008,3,1800,0.08,Retail Store
+ORD00233,2025-09-17,Pune,Aarav Shah,P002,2,1850,0.15,Retail Store
+ORD00234,2025-05-27,Kolhapur,Kabir Joshi,P002,3,1850,0.0,Corporate
+ORD00235,2025-07-16,Nagpur,Kabir Joshi,P008,3,1800,0.0,Corporate
+ORD00236,2025-04-07,Pune,Isha Deshmukh,P006,3,3200,0.02,Online
+ORD00237,2025-06-25,Pune,Meera Kulkarni,P012,1,220,0.02,Corporate
+ORD00238,2025-08-13,Nashik,Rohan Patil,P008,2,1800,0.02,Retail Store
+ORD00239,2025-07-18,Nashik,Aarav Shah,P007,4,2400,0.0,Retail Store
+ORD00240,2025-02-18,Nashik,Sana Khan,P009,3,7800,0.08,Corporate
+ORD00241,2025-11-05,Kolhapur,Sana Khan,P014,1,390,0.0,Online
+ORD00242,2025-06-29,Mumbai,Kabir Joshi,P005,8,14500,0.12,Corporate
+ORD00243,2025-02-13,Mumbai,Sana Khan,P005,3,14500,0.1,Corporate
+ORD00244,2025-12-17,Kolhapur,Rohan Patil,P015,2,2100,0.12,Online
+ORD00245,2025-07-05,Nashik,Isha Deshmukh,P005,1,14500,0.05,Online
+ORD00246,2025-04-26,Pune,Kabir Joshi,P003,1,1450,0.08,Corporate
+ORD00247,2025-09-27,Kolhapur,Isha Deshmukh,P001,3,650,0.02,Online
+ORD00248,2025-03-25,Nagpur,Aarav Shah,P003,5,1450,0.02,Retail Store
+ORD00249,2025-07-06,Kolhapur,Rohan Patil,P011,3,1250,0.15,Corporate
+ORD00250,2025-08-18,Nagpur,Meera Kulkarni,P004,2,950,0.08,Retail Store
+ORD00251,2025-12-14,Nashik,Isha Deshmukh,P010,10,6200,0.15,Corporate
+ORD00252,2025-09-28,Kolhapur,Meera Kulkarni,P007,8,2400,0.05,Retail Store
+ORD00253,2025-01-27,Kolhapur,Aarav Shah,P011,2,1250,0.1,Corporate
+ORD00254,2025-09-22,Mumbai,Rohan Patil,P014,1,390,0.0,Retail Store
+ORD00255,2025-09-20,Mumbai,Isha Deshmukh,P003,5,1450,0.0,Retail Store
+ORD00256,2025-01-14,Mumbai,Isha Deshmukh,P007,1,2400,0.1,Online
+ORD00257,2025-07-11,Nashik,Meera Kulkarni,P004,1,950,0.0,Online
+ORD00258,2025-01-20,Mumbai,Sana Khan,P005,6,14500,0.15,Retail Store
+ORD00259,2025-08-18,Pune,Rohan Patil,P010,1,6200,0.0,Online
+ORD00260,2025-03-18,Pune,Rohan Patil,P009,6,7800,0.12,Online
+ORD00261,2025-06-04,Kolhapur,Isha Deshmukh,P002,1,1850,0.12,Online
+ORD00262,2025-02-26,Kolhapur,Kabir Joshi,P014,6,390,0.0,Online
+ORD00263,2025-03-15,Mumbai,Kabir Joshi,P005,2,14500,0.1,Retail Store
+ORD00264,2025-04-06,Pune,Kabir Joshi,P011,3,1250,0.1,Corporate
+ORD00265,2025-09-17,Nagpur,Isha Deshmukh,P013,10,160,0.0,Online
+ORD00266,2025-11-22,Pune,Rohan Patil,P007,10,2400,0.08,Online
+ORD00267,2025-06-26,Kolhapur,Sana Khan,P004,4,950,0.0,Retail Store
+ORD00268,2025-03-10,Mumbai,Sana Khan,P001,2,650,0.1,Retail Store
+ORD00269,2025-12-23,Pune,Sana Khan,P008,3,1800,0.02,Retail Store
+ORD00270,2025-01-19,Pune,Rohan Patil,P005,1,14500,0.05,Retail Store
+ORD00271,2025-09-21,Nashik,Aarav Shah,P007,10,2400,0.15,Corporate
+ORD00272,2025-04-08,Nashik,Rohan Patil,P005,2,14500,0.0,Online
+ORD00273,2025-07-08,Nagpur,Rohan Patil,P007,5,2400,0.15,Online
+ORD00274,2025-09-12,Pune,Sana Khan,P012,2,220,0.08,Retail Store
+ORD00275,2025-02-10,Kolhapur,Rohan Patil,P007,3,2400,0.02,Retail Store
+ORD00276,2025-02-22,Nashik,Isha Deshmukh,P002,2,1850,0.08,Corporate
+ORD00277,2025-08-07,Nagpur,Aarav Shah,P003,3,1450,0.1,Corporate
+ORD00278,2025-06-30,Pune,Aarav Shah,P010,10,6200,0.08,Corporate
+ORD00279,2025-11-23,Pune,Meera Kulkarni,P007,2,2400,0.02,Corporate
+ORD00280,2025-12-14,Pune,Meera Kulkarni,P013,2,160,0.02,Corporate
+ORD00281,2025-07-07,Kolhapur,Meera Kulkarni,P006,2,3200,0.0,Corporate
+ORD00282,2025-08-19,Kolhapur,Meera Kulkarni,P006,2,3200,0.0,Corporate
+ORD00283,2025-07-07,Mumbai,Aarav Shah,P007,2,2400,0.08,Online
+ORD00284,2025-04-06,Nashik,Rohan Patil,P008,2,1800,0.0,Corporate
+ORD00285,2025-08-17,Nagpur,Meera Kulkarni,P004,10,950,0.08,Online
+ORD00286,2025-03-11,Nagpur,Aarav Shah,P014,1,390,0.02,Corporate
+ORD00287,2025-06-13,Kolhapur,Kabir Joshi,P011,2,1250,0.0,Retail Store
+ORD00288,2025-06-03,Nashik,Kabir Joshi,P014,1,390,0.02,Online
+ORD00289,2025-03-04,Nagpur,Aarav Shah,P004,4,950,0.05,Retail Store
+ORD00290,2025-10-11,Kolhapur,Aarav Shah,P010,2,6200,0.02,Online
+ORD00291,2025-06-08,Kolhapur,Isha Deshmukh,P007,10,2400,0.15,Retail Store
+ORD00292,2025-10-22,Pune,Isha Deshmukh,P002,1,1850,0.1,Retail Store
+ORD00293,2025-12-15,Mumbai,Isha Deshmukh,P009,2,7800,0.02,Corporate
+ORD00294,2025-01-29,Nashik,Meera Kulkarni,P014,1,390,0.02,Online
+ORD00295,2025-06-15,Kolhapur,Rohan Patil,P015,3,2100,0.1,Online
+ORD00296,2025-05-09,Mumbai,Sana Khan,P004,3,950,0.08,Retail Store
+ORD00297,2025-11-11,Kolhapur,Kabir Joshi,P009,1,7800,0.02,Online
+ORD00298,2025-03-29,Kolhapur,Aarav Shah,P011,3,1250,0.1,Online
+ORD00299,2025-02-11,Mumbai,Kabir Joshi,P001,6,650,0.08,Retail Store
+ORD00300,2025-11-13,Nashik,Isha Deshmukh,P011,1,1250,0.08,Online
+ORD00301,2025-12-17,Pune,Meera Kulkarni,P007,1,2400,0.0,Retail Store
+ORD00302,2025-08-01,Kolhapur,Meera Kulkarni,P008,2,1800,0.1,Retail Store
+ORD00303,2025-06-13,Nagpur,Meera Kulkarni,P012,10,220,0.1,Retail Store
+ORD00304,2025-09-21,Nagpur,Aarav Shah,P009,1,7800,0.05,Retail Store
+ORD00305,2025-08-19,Nashik,Isha Deshmukh,P004,1,950,0.0,Corporate
+ORD00306,2025-08-03,Nashik,Kabir Joshi,P004,8,950,0.02,Corporate
+ORD00307,2025-06-10,Kolhapur,Isha Deshmukh,P004,4,950,0.15,Retail Store
+ORD00308,2025-06-07,Kolhapur,Isha Deshmukh,P008,1,1800,0.12,Online
+ORD00309,2025-04-21,Nashik,Isha Deshmukh,P010,2,6200,0.0,Corporate
+ORD00310,2025-12-01,Pune,Isha Deshmukh,P011,2,1250,0.0,Online
+ORD00311,2025-05-16,Nashik,Aarav Shah,P012,2,220,0.12,Retail Store
+ORD00312,2025-01-27,Kolhapur,Rohan Patil,P010,3,6200,0.1,Online
+ORD00313,2025-07-17,Kolhapur,Sana Khan,P009,2,7800,0.08,Corporate
+ORD00314,2025-03-02,Nashik,Rohan Patil,P003,8,1450,0.12,Corporate
+ORD00315,2025-07-07,Kolhapur,Aarav Shah,P013,1,160,0.12,Online
+ORD00316,2025-01-20,Kolhapur,Isha Deshmukh,P003,3,1450,0.15,Online
+ORD00317,2025-11-07,Kolhapur,Rohan Patil,P015,2,2100,0.1,Online
+ORD00318,2025-07-21,Kolhapur,Rohan Patil,P010,4,6200,0.08,Corporate
+ORD00319,2025-09-18,Nagpur,Aarav Shah,P009,2,7800,0.08,Retail Store
+ORD00320,2025-06-19,Kolhapur,Rohan Patil,P011,1,1250,0.12,Corporate
+ORD00321,2025-12-19,Nashik,Sana Khan,P011,1,1250,0.15,Corporate
+ORD00322,2025-10-23,Mumbai,Kabir Joshi,P004,3,950,0.15,Corporate
+ORD00323,2025-11-14,Mumbai,Aarav Shah,P013,5,160,0.02,Corporate
+ORD00324,2025-12-25,Nashik,Isha Deshmukh,P002,1,1850,0.15,Online
+ORD00325,2025-07-31,Pune,Sana Khan,P012,1,220,0.15,Online
+ORD00326,2025-09-23,Kolhapur,Isha Deshmukh,P004,3,950,0.15,Retail Store
+ORD00327,2025-03-30,Kolhapur,Rohan Patil,P008,6,1800,0.1,Corporate
+ORD00328,2025-12-15,Kolhapur,Isha Deshmukh,P011,4,1250,0.08,Online
+ORD00329,2025-05-07,Nashik,Rohan Patil,P005,3,14500,0.05,Corporate
+ORD00330,2025-04-17,Nagpur,Rohan Patil,P012,3,220,0.1,Corporate
+ORD00331,2025-05-21,Nagpur,Rohan Patil,P005,1,14500,0.12,Online
+ORD00332,2025-05-29,Nashik,Isha Deshmukh,P001,1,650,0.0,Corporate
+ORD00333,2025-05-12,Kolhapur,Rohan Patil,P012,2,220,0.05,Corporate
+ORD00334,2025-12-23,Mumbai,Aarav Shah,P005,1,14500,0.05,Corporate
+ORD00335,2025-09-29,Pune,Isha Deshmukh,P004,3,950,0.0,Retail Store
+ORD00336,2025-08-30,Pune,Kabir Joshi,P002,3,1850,0.02,Online
+ORD00337,2025-07-28,Nagpur,Sana Khan,P011,6,1250,0.15,Online
+ORD00338,2025-05-28,Pune,Sana Khan,P006,1,3200,0.0,Corporate
+ORD00339,2025-04-29,Mumbai,Isha Deshmukh,P009,4,7800,0.0,Online
+ORD00340,2025-01-19,Mumbai,Sana Khan,P014,2,390,0.15,Retail Store
+ORD00341,2025-01-20,Nashik,Rohan Patil,P001,1,650,0.0,Retail Store
+ORD00342,2025-11-25,Kolhapur,Isha Deshmukh,P009,2,7800,0.02,Retail Store
+ORD00343,2025-04-09,Nagpur,Sana Khan,P013,1,160,0.02,Retail Store
+ORD00344,2025-04-06,Kolhapur,Sana Khan,P001,4,650,0.08,Online
+ORD00345,2025-03-31,Nagpur,Kabir Joshi,P010,5,6200,0.12,Retail Store
+ORD00346,2025-02-14,Mumbai,Isha Deshmukh,P007,3,2400,0.02,Retail Store
+ORD00347,2025-05-08,Nagpur,Rohan Patil,P001,1,650,0.05,Retail Store
+ORD00348,2025-06-04,Nashik,Sana Khan,P010,3,6200,0.0,Retail Store
+ORD00349,2025-12-21,Nagpur,Rohan Patil,P004,1,950,0.0,Online
+ORD00350,2025-07-27,Pune,Sana Khan,P011,2,1250,0.08,Retail Store
+ORD00351,2025-07-08,Nagpur,Meera Kulkarni,P010,1,6200,0.02,Retail Store
+ORD00352,2025-11-07,Kolhapur,Sana Khan,P006,2,3200,0.15,Online
+ORD00353,2025-05-07,Kolhapur,Isha Deshmukh,P011,4,1250,0.0,Corporate
+ORD00354,2025-12-27,Pune,Kabir Joshi,P006,1,3200,0.0,Corporate
+ORD00355,2025-04-14,Nashik,Kabir Joshi,P010,2,6200,0.02,Retail Store
+ORD00356,2025-03-01,Pune,Kabir Joshi,P011,1,1250,0.15,Retail Store
+ORD00357,2025-01-29,Nagpur,Kabir Joshi,P008,1,1800,0.12,Online
+ORD00358,2025-10-14,Pune,Isha Deshmukh,P008,3,1800,0.08,Retail Store
+ORD00359,2025-01-02,Pune,Isha Deshmukh,P012,1,220,0.0,Retail Store
+ORD00360,2025-12-25,Pune,Isha Deshmukh,P002,2,1850,0.0,Online
+ORD00361,2025-05-27,Nagpur,Rohan Patil,P007,1,2400,0.02,Retail Store
+ORD00362,2025-08-18,Nagpur,Aarav Shah,P014,6,390,0.12,Corporate
+ORD00363,2025-12-05,Pune,Meera Kulkarni,P014,2,390,0.1,Corporate
+ORD00364,2025-07-21,Pune,Aarav Shah,P009,1,7800,0.05,Retail Store
+ORD00365,2025-08-26,Kolhapur,Isha Deshmukh,P011,3,1250,0.12,Online
+ORD00366,2025-05-07,Mumbai,Sana Khan,P008,2,1800,0.08,Online
+ORD00367,2025-01-17,Mumbai,Meera Kulkarni,P013,3,160,0.0,Online
+ORD00368,2025-02-21,Mumbai,Sana Khan,P010,1,6200,0.0,Online
+ORD00369,2025-07-25,Pune,Meera Kulkarni,P008,1,1800,0.05,Corporate
+ORD00370,2025-05-29,Kolhapur,Kabir Joshi,P004,4,950,0.1,Corporate
+ORD00371,2025-06-14,Kolhapur,Meera Kulkarni,P004,2,950,0.02,Retail Store
+ORD00372,2025-06-03,Nagpur,Kabir Joshi,P005,1,14500,0.02,Retail Store
+ORD00373,2025-01-25,Kolhapur,Rohan Patil,P006,6,3200,0.12,Corporate
+ORD00374,2025-08-02,Mumbai,Kabir Joshi,P007,1,2400,0.12,Retail Store
+ORD00375,2025-05-04,Nagpur,Aarav Shah,P014,1,390,0.02,Corporate
+ORD00376,2025-07-31,Nagpur,Meera Kulkarni,P007,3,2400,0.02,Retail Store
+ORD00377,2025-04-15,Nashik,Aarav Shah,P006,3,3200,0.15,Corporate
+ORD00378,2025-04-08,Pune,Meera Kulkarni,P001,1,650,0.0,Corporate
+ORD00379,2025-12-10,Nashik,Rohan Patil,P009,1,7800,0.05,Online
+ORD00380,2025-04-19,Nagpur,Meera Kulkarni,P015,1,2100,0.0,Corporate
+ORD00381,2025-11-06,Kolhapur,Rohan Patil,P012,1,220,0.05,Retail Store
+ORD00382,2025-07-14,Nashik,Rohan Patil,P008,2,1800,0.1,Retail Store
+ORD00383,2025-09-20,Nagpur,Rohan Patil,P015,2,2100,0.0,Online
+ORD00384,2025-07-09,Mumbai,Aarav Shah,P006,2,3200,0.05,Retail Store
+ORD00385,2025-10-11,Nashik,Meera Kulkarni,P015,3,2100,0.12,Online
+ORD00386,2025-06-18,Nagpur,Kabir Joshi,P004,2,950,0.05,Corporate
+ORD00387,2025-12-17,Nagpur,Isha Deshmukh,P006,1,3200,0.15,Online
+ORD00388,2025-06-30,Mumbai,Kabir Joshi,P003,1,1450,0.15,Corporate
+ORD00389,2025-01-31,Pune,Aarav Shah,P009,1,7800,0.0,Retail Store
+ORD00390,2025-03-12,Mumbai,Aarav Shah,P014,3,390,0.0,Online
+ORD00391,2025-09-16,Nagpur,Aarav Shah,P008,2,1800,0.15,Online
+ORD00392,2025-09-30,Kolhapur,Sana Khan,P009,2,7800,0.0,Retail Store
+ORD00393,2025-10-02,Mumbai,Aarav Shah,P005,1,14500,0.12,Online
+ORD00394,2025-09-26,Nashik,Rohan Patil,P003,1,1450,0.08,Retail Store
+ORD00395,2025-02-10,Kolhapur,Meera Kulkarni,P006,8,3200,0.15,Corporate
+ORD00396,2025-04-26,Pune,Aarav Shah,P005,3,14500,0.0,Retail Store
+ORD00397,2025-07-14,Pune,Sana Khan,P007,3,2400,0.0,Online
+ORD00398,2025-02-12,Kolhapur,Aarav Shah,P008,5,1800,0.1,Corporate
+ORD00399,2025-01-22,Nashik,Aarav Shah,P004,1,950,0.15,Online
+ORD00400,2025-12-17,Mumbai,Rohan Patil,P015,1,2100,0.0,Online
+ORD00401,2025-04-17,Pune,Rohan Patil,P010,1,6200,0.12,Online
+ORD00402,2025-10-16,Kolhapur,Rohan Patil,P004,3,950,0.12,Retail Store
+ORD00403,2025-03-13,Kolhapur,Sana Khan,P013,10,160,0.0,Retail Store
+ORD00404,2025-01-28,Nashik,Kabir Joshi,P002,2,1850,0.0,Corporate
+ORD00405,2025-11-01,Pune,Sana Khan,P007,8,2400,0.1,Retail Store
+ORD00406,2025-08-19,Nagpur,Meera Kulkarni,P008,1,1800,0.12,Corporate
+ORD00407,2025-10-27,Mumbai,Sana Khan,P011,2,1250,0.08,Online
+ORD00408,2025-02-12,Nagpur,Rohan Patil,P005,1,14500,0.02,Retail Store
+ORD00409,2025-02-24,Nagpur,Rohan Patil,P002,1,1850,0.08,Retail Store
+ORD00410,2025-02-22,Nagpur,Kabir Joshi,P003,1,1450,0.12,Corporate
+ORD00411,2025-09-20,Nashik,Kabir Joshi,P007,1,2400,0.0,Online
+ORD00412,2025-11-02,Pune,Rohan Patil,P010,4,6200,0.12,Retail Store
+ORD00413,2025-07-18,Kolhapur,Kabir Joshi,P013,1,160,0.05,Online
+ORD00414,2025-12-17,Nashik,Rohan Patil,P007,1,2400,0.08,Retail Store
+ORD00415,2025-03-16,Nagpur,Rohan Patil,P002,1,1850,0.08,Retail Store
+ORD00416,2025-02-09,Nagpur,Kabir Joshi,P006,1,3200,0.05,Corporate
+ORD00417,2025-04-11,Pune,Isha Deshmukh,P008,1,1800,0.08,Retail Store
+ORD00418,2025-11-14,Nagpur,Rohan Patil,P007,4,2400,0.1,Retail Store
+ORD00419,2025-11-30,Kolhapur,Sana Khan,P010,1,6200,0.1,Online
+ORD00420,2025-09-03,Nashik,Rohan Patil,P006,1,3200,0.12,Corporate
+ORD00421,2025-12-22,Nashik,Isha Deshmukh,P011,2,1250,0.05,Retail Store
+ORD00422,2025-07-21,Kolhapur,Kabir Joshi,P006,1,3200,0.05,Online
+ORD00423,2025-12-16,Mumbai,Isha Deshmukh,P013,3,160,0.15,Retail Store
+ORD00424,2025-12-21,Nagpur,Meera Kulkarni,P002,4,1850,0.12,Corporate
+ORD00425,2025-06-05,Nagpur,Isha Deshmukh,P004,1,950,0.02,Online
+ORD00426,2025-08-18,Kolhapur,Kabir Joshi,P010,2,6200,0.12,Corporate
+ORD00427,2025-08-03,Kolhapur,Kabir Joshi,P009,1,7800,0.1,Corporate
+ORD00428,2025-02-13,Mumbai,Sana Khan,P002,4,1850,0.1,Corporate
+ORD00429,2025-01-23,Nashik,Isha Deshmukh,P010,10,6200,0.12,Online
+ORD00430,2025-01-06,Nagpur,Rohan Patil,P002,1,1850,0.05,Retail Store
+ORD00431,2025-08-26,Nashik,Aarav Shah,P013,3,160,0.02,Retail Store
+ORD00432,2025-02-23,Pune,Sana Khan,P005,2,14500,0.0,Online
+ORD00433,2025-06-28,Kolhapur,Isha Deshmukh,P005,2,14500,0.05,Retail Store
+ORD00434,2025-09-01,Nashik,Aarav Shah,P002,2,1850,0.15,Retail Store
+ORD00435,2025-01-23,Nashik,Sana Khan,P013,3,160,0.0,Online
+ORD00436,2025-12-13,Kolhapur,Meera Kulkarni,P013,1,160,0.05,Corporate
+ORD00437,2025-03-23,Mumbai,Isha Deshmukh,P006,3,3200,0.15,Corporate
+ORD00438,2025-04-05,Nagpur,Aarav Shah,P003,3,1450,0.12,Corporate
+ORD00439,2025-11-11,Nagpur,Aarav Shah,P015,1,2100,0.12,Corporate
+ORD00440,2025-04-20,Kolhapur,Aarav Shah,P004,1,950,0.0,Corporate
+ORD00441,2025-04-06,Pune,Rohan Patil,P006,2,3200,0.15,Corporate
+ORD00442,2025-09-08,Kolhapur,Isha Deshmukh,P009,8,7800,0.1,Corporate
+ORD00443,2025-07-20,Nagpur,Kabir Joshi,P010,1,6200,0.1,Online
+ORD00444,2025-12-11,Mumbai,Rohan Patil,P012,4,220,0.0,Online
+ORD00445,2025-05-03,Mumbai,Kabir Joshi,P005,1,14500,0.1,Retail Store
+ORD00446,2025-08-03,Nagpur,Meera Kulkarni,P010,1,6200,0.12,Retail Store
+ORD00447,2025-11-22,Kolhapur,Meera Kulkarni,P009,3,7800,0.02,Retail Store
+ORD00448,2025-05-28,Kolhapur,Aarav Shah,P003,1,1450,0.15,Retail Store
+ORD00449,2025-01-05,Kolhapur,Kabir Joshi,P008,1,1800,0.12,Corporate
+ORD00450,2025-09-11,Nagpur,Isha Deshmukh,P007,3,2400,0.12,Online
+ORD00451,2025-02-12,Nashik,Aarav Shah,P010,1,6200,0.05,Retail Store
+ORD00452,2025-04-26,Kolhapur,Sana Khan,P009,1,7800,0.15,Retail Store
+ORD00453,2025-10-09,Nashik,Kabir Joshi,P009,1,7800,0.0,Retail Store
+ORD00454,2025-10-05,Kolhapur,Meera Kulkarni,P014,4,390,0.15,Retail Store
+ORD00455,2025-02-22,Nashik,Aarav Shah,P012,5,220,0.05,Retail Store
+ORD00456,2025-05-15,Nagpur,Aarav Shah,P006,5,3200,0.0,Online
+ORD00457,2025-04-18,Kolhapur,Sana Khan,P013,4,160,0.1,Retail Store
+ORD00458,2025-03-26,Mumbai,Aarav Shah,P010,1,6200,0.05,Corporate
+ORD00459,2025-06-29,Nashik,Sana Khan,P009,1,7800,0.02,Retail Store
+ORD00460,2025-05-29,Mumbai,Isha Deshmukh,P010,1,6200,0.0,Online
+ORD00461,2025-05-22,Mumbai,Meera Kulkarni,P014,3,390,0.02,Corporate
+ORD00462,2025-06-14,Nagpur,Meera Kulkarni,P014,1,390,0.12,Corporate
+ORD00463,2025-11-20,Nagpur,Aarav Shah,P005,3,14500,0.12,Corporate
+ORD00464,2025-02-17,Nashik,Isha Deshmukh,P007,2,2400,0.08,Retail Store
+ORD00465,2025-06-17,Nagpur,Sana Khan,P010,1,6200,0.0,Corporate
+ORD00466,2025-12-24,Mumbai,Isha Deshmukh,P006,5,3200,0.12,Online
+ORD00467,2025-09-11,Nashik,Kabir Joshi,P005,2,14500,0.08,Corporate
+ORD00468,2025-03-08,Pune,Aarav Shah,P010,5,6200,0.1,Online
+ORD00469,2025-11-17,Pune,Meera Kulkarni,P013,5,160,0.0,Retail Store
+ORD00470,2025-08-22,Mumbai,Sana Khan,P001,10,650,0.12,Online
+ORD00471,2025-11-29,Pune,Sana Khan,P005,1,14500,0.08,Retail Store
+ORD00472,2025-05-09,Pune,Isha Deshmukh,P002,2,1850,0.02,Corporate
+ORD00473,2025-06-06,Nagpur,Sana Khan,P012,3,220,0.05,Online
+ORD00474,2025-12-27,Pune,Meera Kulkarni,P002,1,1850,0.15,Corporate
+ORD00475,2025-04-26,Pune,Sana Khan,P009,3,7800,0.0,Retail Store
+ORD00476,2025-03-03,Nagpur,Aarav Shah,P014,2,390,0.02,Online
+ORD00477,2025-07-16,Pune,Rohan Patil,P002,4,1850,0.0,Retail Store
+ORD00478,2025-06-03,Mumbai,Aarav Shah,P003,2,1450,0.02,Corporate
+ORD00479,2025-10-16,Nagpur,Rohan Patil,P001,3,650,0.02,Corporate
+ORD00480,2025-04-20,Kolhapur,Sana Khan,P011,4,1250,0.12,Retail Store
+ORD00481,2025-04-22,Pune,Kabir Joshi,P002,5,1850,0.02,Corporate
+ORD00482,2025-07-16,Mumbai,Meera Kulkarni,P006,8,3200,0.1,Retail Store
+ORD00483,2025-11-27,Pune,Sana Khan,P002,1,1850,0.08,Retail Store
+ORD00484,2025-04-16,Nagpur,Rohan Patil,P009,3,7800,0.05,Corporate
+ORD00485,2025-01-28,Nagpur,Isha Deshmukh,P013,5,160,0.05,Online
+ORD00486,2025-05-04,Kolhapur,Aarav Shah,P008,3,1800,0.0,Retail Store
+ORD00487,2025-06-12,Nashik,Kabir Joshi,P003,2,1450,0.12,Corporate
+ORD00488,2025-03-30,Pune,Kabir Joshi,P013,2,160,0.0,Online
+ORD00489,2025-01-08,Nagpur,Kabir Joshi,P005,1,14500,0.0,Retail Store
+ORD00490,2025-11-18,Nagpur,Sana Khan,P012,2,220,0.12,Retail Store
+ORD00491,2025-02-12,Nashik,Aarav Shah,P011,2,1250,0.02,Retail Store
+ORD00492,2025-02-10,Kolhapur,Rohan Patil,P009,6,7800,0.02,Retail Store
+ORD00493,2025-10-28,Nashik,Sana Khan,P011,4,1250,0.0,Retail Store
+ORD00494,2025-05-03,Pune,Isha Deshmukh,P001,1,650,0.12,Corporate
+ORD00495,2025-11-08,Pune,Aarav Shah,P001,2,650,0.02,Corporate
+ORD00496,2025-03-12,Nashik,Kabir Joshi,P012,1,220,0.15,Corporate
+ORD00497,2025-05-13,Pune,Aarav Shah,P003,2,1450,0.08,Retail Store
+ORD00498,2025-08-08,Kolhapur,Sana Khan,P005,2,14500,0.08,Online
+ORD00499,2025-09-12,Nagpur,Kabir Joshi,P008,2,1800,0.0,Online
+ORD00500,2025-07-08,Kolhapur,Sana Khan,P003,1,1450,0.0,Corporate
+ORD00501,2025-03-01,Pune,Aarav Shah,P004,4,950,0.0,Online
+ORD00502,2025-01-24,Mumbai,Aarav Shah,P008,2,1800,0.02,Corporate
+ORD00503,2025-12-02,Nagpur,Sana Khan,P007,1,2400,0.05,Retail Store
+ORD00504,2025-05-19,Pune,Kabir Joshi,P014,1,390,0.1,Corporate
+ORD00505,2025-01-27,Nagpur,Aarav Shah,P003,1,1450,0.0,Retail Store
+ORD00506,2025-05-25,Pune,Kabir Joshi,P013,5,160,0.1,Retail Store
+ORD00507,2025-01-05,Kolhapur,Meera Kulkarni,P006,1,3200,0.08,Retail Store
+ORD00508,2025-07-08,Kolhapur,Meera Kulkarni,P010,8,6200,0.05,Online
+ORD00509,2025-01-04,Kolhapur,Rohan Patil,P015,2,2100,0.05,Corporate
+ORD00510,2025-12-22,Pune,Sana Khan,P015,1,2100,0.1,Retail Store
+ORD00511,2025-06-07,Nagpur,Isha Deshmukh,P002,1,1850,0.05,Online
+ORD00512,2025-03-14,Mumbai,Kabir Joshi,P012,1,220,0.0,Retail Store
+ORD00513,2025-12-25,Kolhapur,Aarav Shah,P015,2,2100,0.0,Corporate
+ORD00514,2025-03-10,Kolhapur,Kabir Joshi,P011,4,1250,0.0,Online
+ORD00515,2025-08-11,Nashik,Rohan Patil,P011,8,1250,0.05,Retail Store
+ORD00516,2025-07-21,Nashik,Isha Deshmukh,P012,5,220,0.1,Retail Store
+ORD00517,2025-04-30,Kolhapur,Aarav Shah,P002,6,1850,0.02,Online
+ORD00518,2025-02-24,Nagpur,Aarav Shah,P003,2,1450,0.1,Corporate
+ORD00519,2025-07-03,Nagpur,Rohan Patil,P013,1,160,0.08,Online
+ORD00520,2025-02-16,Kolhapur,Aarav Shah,P003,4,1450,0.08,Online
+ORD00521,2025-06-17,Nashik,Isha Deshmukh,P003,1,1450,0.05,Corporate
+ORD00522,2025-01-26,Pune,Isha Deshmukh,P011,1,1250,0.02,Retail Store
+ORD00523,2025-10-12,Nagpur,Aarav Shah,P012,3,220,0.0,Online
+ORD00524,2025-03-04,Mumbai,Meera Kulkarni,P001,1,650,0.05,Retail Store
+ORD00525,2025-07-10,Kolhapur,Kabir Joshi,P011,3,1250,0.0,Retail Store
+ORD00526,2025-02-08,Nagpur,Meera Kulkarni,P001,10,650,0.05,Online
+ORD00527,2025-06-19,Pune,Meera Kulkarni,P002,1,1850,0.15,Corporate
+ORD00528,2025-08-10,Pune,Isha Deshmukh,P014,3,390,0.15,Corporate
+ORD00529,2025-08-07,Nashik,Rohan Patil,P003,2,1450,0.02,Retail Store
+ORD00530,2025-03-18,Nashik,Isha Deshmukh,P001,3,650,0.05,Retail Store
+ORD00531,2025-10-09,Nagpur,Meera Kulkarni,P008,1,1800,0.08,Retail Store
+ORD00532,2025-04-13,Kolhapur,Aarav Shah,P011,5,1250,0.05,Retail Store
+ORD00533,2025-07-03,Nashik,Kabir Joshi,P008,2,1800,0.15,Corporate
+ORD00534,2025-06-14,Nashik,Kabir Joshi,P007,1,2400,0.0,Online
+ORD00535,2025-01-16,Pune,Isha Deshmukh,P015,4,2100,0.08,Corporate
+ORD00536,2025-07-03,Mumbai,Aarav Shah,P013,3,160,0.05,Online
+ORD00537,2025-12-03,Mumbai,Kabir Joshi,P004,1,950,0.0,Retail Store
+ORD00538,2025-07-01,Mumbai,Meera Kulkarni,P015,5,2100,0.02,Corporate
+ORD00539,2025-06-12,Kolhapur,Aarav Shah,P013,4,160,0.1,Corporate
+ORD00540,2025-12-25,Kolhapur,Meera Kulkarni,P006,6,3200,0.02,Retail Store
+ORD00541,2025-10-05,Pune,Aarav Shah,P005,1,14500,0.0,Online
+ORD00542,2025-11-05,Pune,Rohan Patil,P004,1,950,0.15,Corporate
+ORD00543,2025-04-14,Nashik,Aarav Shah,P013,1,160,0.02,Online
+ORD00544,2025-03-17,Pune,Kabir Joshi,P010,3,6200,0.02,Retail Store
+ORD00545,2025-02-07,Kolhapur,Aarav Shah,P006,3,3200,0.12,Retail Store
+ORD00546,2025-06-04,Nagpur,Sana Khan,P006,1,3200,0.02,Retail Store
+ORD00547,2025-11-29,Mumbai,Sana Khan,P006,1,3200,0.1,Corporate
+ORD00548,2025-03-31,Mumbai,Meera Kulkarni,P007,2,2400,0.08,Corporate
+ORD00549,2025-01-01,Kolhapur,Aarav Shah,P012,6,220,0.12,Online
+ORD00550,2025-11-05,Kolhapur,Aarav Shah,P006,6,3200,0.05,Retail Store
+ORD00551,2025-03-14,Nashik,Rohan Patil,P006,4,3200,0.05,Online
+ORD00552,2025-11-22,Nagpur,Aarav Shah,P015,8,2100,0.1,Retail Store
+ORD00553,2025-04-18,Nashik,Aarav Shah,P004,3,950,0.1,Corporate
+ORD00554,2025-01-01,Mumbai,Isha Deshmukh,P001,2,650,0.12,Retail Store
+ORD00555,2025-07-13,Nagpur,Kabir Joshi,P006,2,3200,0.0,Corporate
+ORD00556,2025-12-18,Pune,Rohan Patil,P004,1,950,0.0,Online
+ORD00557,2025-06-13,Nashik,Meera Kulkarni,P005,8,14500,0.0,Retail Store
+ORD00558,2025-03-24,Nashik,Kabir Joshi,P012,1,220,0.0,Corporate
+ORD00559,2025-09-05,Kolhapur,Isha Deshmukh,P012,1,220,0.02,Online
+ORD00560,2025-01-28,Nagpur,Sana Khan,P002,2,1850,0.05,Corporate
+ORD00561,2025-10-04,Mumbai,Aarav Shah,P005,3,14500,0.08,Online
+ORD00562,2025-07-21,Mumbai,Aarav Shah,P010,2,6200,0.15,Retail Store
+ORD00563,2025-01-02,Mumbai,Aarav Shah,P007,1,2400,0.15,Online
+ORD00564,2025-04-16,Nagpur,Aarav Shah,P003,3,1450,0.0,Retail Store
+ORD00565,2025-07-23,Pune,Sana Khan,P008,2,1800,0.08,Corporate
+ORD00566,2025-07-18,Nashik,Meera Kulkarni,P003,2,1450,0.12,Retail Store
+ORD00567,2025-01-23,Mumbai,Rohan Patil,P005,2,14500,0.08,Corporate
+ORD00568,2025-02-01,Pune,Sana Khan,P003,4,1450,0.0,Retail Store
+ORD00569,2025-10-05,Kolhapur,Aarav Shah,P007,8,2400,0.05,Retail Store
+ORD00570,2025-09-25,Kolhapur,Meera Kulkarni,P007,8,2400,0.15,Retail Store
+ORD00571,2025-06-03,Kolhapur,Kabir Joshi,P002,2,1850,0.0,Corporate
+ORD00572,2025-10-20,Pune,Isha Deshmukh,P011,10,1250,0.02,Online
+ORD00573,2025-03-27,Pune,Isha Deshmukh,P004,4,950,0.02,Online
+ORD00574,2025-12-16,Kolhapur,Rohan Patil,P007,1,2400,0.02,Retail Store
+ORD00575,2025-02-04,Kolhapur,Rohan Patil,P002,2,1850,0.12,Retail Store
+ORD00576,2025-09-24,Kolhapur,Kabir Joshi,P008,6,1800,0.0,Corporate
+ORD00577,2025-08-03,Kolhapur,Kabir Joshi,P002,2,1850,0.02,Corporate
+ORD00578,2025-02-21,Nashik,Kabir Joshi,P015,1,2100,0.0,Retail Store
+ORD00579,2025-07-30,Kolhapur,Kabir Joshi,P005,2,14500,0.15,Retail Store
+ORD00580,2025-01-20,Kolhapur,Kabir Joshi,P003,1,1450,0.02,Corporate
+ORD00581,2025-12-22,Mumbai,Aarav Shah,P007,1,2400,0.1,Corporate
+ORD00582,2025-09-01,Pune,Rohan Patil,P015,1,2100,0.1,Retail Store
+ORD00583,2025-06-09,Mumbai,Meera Kulkarni,P005,5,14500,0.0,Retail Store
+ORD00584,2025-08-15,Nagpur,Kabir Joshi,P013,4,160,0.08,Corporate
+ORD00585,2025-02-15,Nagpur,Kabir Joshi,P004,2,950,0.12,Retail Store
+ORD00586,2025-01-29,Nashik,Sana Khan,P009,4,7800,0.0,Corporate
+ORD00587,2025-07-26,Mumbai,Meera Kulkarni,P003,4,1450,0.0,Online
+ORD00588,2025-01-30,Nashik,Sana Khan,P004,1,950,0.0,Online
+ORD00589,2025-05-21,Pune,Sana Khan,P006,4,3200,0.12,Online
+ORD00590,2025-05-04,Mumbai,Isha Deshmukh,P006,2,3200,0.15,Corporate
+ORD00591,2025-10-10,Pune,Rohan Patil,P006,2,3200,0.08,Online
+ORD00592,2025-07-17,Mumbai,Sana Khan,P001,1,650,0.05,Online
+ORD00593,2025-12-13,Kolhapur,Aarav Shah,P004,1,950,0.12,Corporate
+ORD00594,2025-01-05,Kolhapur,Aarav Shah,P008,6,1800,0.02,Online
+ORD00595,2025-05-10,Nashik,Isha Deshmukh,P010,4,6200,0.08,Retail Store
+ORD00596,2025-06-28,Nashik,Sana Khan,P008,1,1800,0.15,Corporate
+ORD00597,2025-11-16,Kolhapur,Sana Khan,P007,3,2400,0.0,Retail Store
+ORD00598,2025-10-15,Nashik,Sana Khan,P011,3,1250,0.08,Online
+ORD00599,2025-09-04,Nashik,Rohan Patil,P002,2,1850,0.08,Retail Store
+ORD00600,2025-12-02,Mumbai,Meera Kulkarni,P012,8,220,0.08,Corporate
+ORD00601,2025-05-04,Nashik,Sana Khan,P015,1,2100,0.12,Online
+ORD00602,2025-01-14,Nashik,Isha Deshmukh,P011,2,1250,0.08,Retail Store
+ORD00603,2025-07-18,Nashik,Sana Khan,P012,1,220,0.05,Corporate
+ORD00604,2025-04-24,Nashik,Kabir Joshi,P011,2,1250,0.15,Retail Store
+ORD00605,2025-03-29,Nashik,Aarav Shah,P014,3,390,0.02,Retail Store
+ORD00606,2025-03-07,Nashik,Sana Khan,P012,1,220,0.02,Online
+ORD00607,2025-04-24,Nagpur,Rohan Patil,P006,1,3200,0.08,Retail Store
+ORD00608,2025-05-14,Nagpur,Aarav Shah,P010,1,6200,0.0,Corporate
+ORD00609,2025-10-26,Nagpur,Meera Kulkarni,P010,6,6200,0.0,Corporate
+ORD00610,2025-03-03,Nagpur,Aarav Shah,P014,3,390,0.08,Online
+ORD00611,2025-03-12,Mumbai,Rohan Patil,P004,2,950,0.15,Corporate
+ORD00612,2025-04-03,Mumbai,Rohan Patil,P013,1,160,0.1,Corporate
+ORD00613,2025-01-30,Mumbai,Kabir Joshi,P001,2,650,0.05,Online
+ORD00614,2025-09-08,Mumbai,Kabir Joshi,P013,4,160,0.0,Retail Store
+ORD00615,2025-11-21,Nagpur,Aarav Shah,P007,2,2400,0.15,Online
+ORD00616,2025-10-01,Nashik,Kabir Joshi,P004,4,950,0.0,Online
+ORD00617,2025-01-10,Mumbai,Sana Khan,P011,1,1250,0.05,Retail Store
+ORD00618,2025-06-09,Mumbai,Aarav Shah,P003,1,1450,0.08,Online
+ORD00619,2025-06-02,Nagpur,Sana Khan,P005,2,14500,0.1,Online
+ORD00620,2025-06-25,Mumbai,Isha Deshmukh,P015,2,2100,0.05,Online
+ORD00621,2025-04-27,Mumbai,Sana Khan,P004,3,950,0.02,Online
+ORD00622,2025-10-29,Pune,Isha Deshmukh,P009,1,7800,0.1,Corporate
+ORD00623,2025-05-11,Kolhapur,Aarav Shah,P013,2,160,0.0,Corporate
+ORD00624,2025-02-25,Pune,Isha Deshmukh,P011,5,1250,0.0,Retail Store
+ORD00625,2025-07-14,Mumbai,Meera Kulkarni,P002,2,1850,0.15,Corporate
+ORD00626,2025-12-18,Pune,Sana Khan,P011,1,1250,0.12,Corporate
+ORD00627,2025-05-19,Nagpur,Aarav Shah,P010,3,6200,0.02,Corporate
+ORD00628,2025-11-13,Nagpur,Meera Kulkarni,P002,1,1850,0.0,Corporate
+ORD00629,2025-04-13,Nashik,Sana Khan,P013,1,160,0.05,Retail Store
+ORD00630,2025-06-01,Mumbai,Sana Khan,P003,1,1450,0.15,Retail Store
+ORD00631,2025-06-19,Pune,Kabir Joshi,P004,1,950,0.0,Corporate
+ORD00632,2025-09-10,Pune,Rohan Patil,P003,6,1450,0.0,Corporate
+ORD00633,2025-04-29,Nashik,Isha Deshmukh,P008,10,1800,0.08,Online
+ORD00634,2025-02-21,Nashik,Rohan Patil,P014,1,390,0.0,Corporate
+ORD00635,2025-06-10,Pune,Aarav Shah,P007,4,2400,0.0,Online
+ORD00636,2025-12-06,Nagpur,Kabir Joshi,P011,1,1250,0.1,Retail Store
+ORD00637,2025-02-17,Pune,Isha Deshmukh,P006,4,3200,0.02,Retail Store
+ORD00638,2025-08-22,Nagpur,Sana Khan,P005,5,14500,0.15,Online
+ORD00639,2025-02-27,Mumbai,Aarav Shah,P003,3,1450,0.0,Retail Store
+ORD00640,2025-10-30,Mumbai,Kabir Joshi,P008,4,1800,0.15,Retail Store
+ORD00641,2025-07-03,Nagpur,Isha Deshmukh,P010,1,6200,0.02,Online
+ORD00642,2025-07-30,Nashik,Aarav Shah,P008,1,1800,0.08,Corporate
+ORD00643,2025-12-14,Nashik,Kabir Joshi,P009,4,7800,0.05,Corporate
+ORD00644,2025-12-19,Mumbai,Isha Deshmukh,P012,3,220,0.12,Retail Store
+ORD00645,2025-12-06,Kolhapur,Kabir Joshi,P011,3,1250,0.02,Online
+ORD00646,2025-01-06,Nagpur,Meera Kulkarni,P011,6,1250,0.15,Online
+ORD00647,2025-09-09,Pune,Kabir Joshi,P006,1,3200,0.08,Online
+ORD00648,2025-10-09,Pune,Isha Deshmukh,P011,2,1250,0.05,Retail Store
+ORD00649,2025-10-21,Nagpur,Rohan Patil,P008,1,1800,0.15,Online
+ORD00650,2025-09-12,Nagpur,Isha Deshmukh,P012,3,220,0.0,Online
+ORD00651,2025-10-13,Kolhapur,Kabir Joshi,P009,1,7800,0.0,Corporate
+ORD00652,2025-06-05,Nagpur,Rohan Patil,P015,2,2100,0.05,Retail Store
+ORD00653,2025-01-28,Nashik,Kabir Joshi,P014,1,390,0.15,Corporate
+ORD00654,2025-11-04,Nagpur,Aarav Shah,P008,3,1800,0.1,Online
+ORD00655,2025-12-04,Nashik,Kabir Joshi,P004,1,950,0.1,Corporate
+ORD00656,2025-07-11,Nagpur,Meera Kulkarni,P012,1,220,0.02,Corporate
+ORD00657,2025-07-29,Mumbai,Aarav Shah,P002,1,1850,0.05,Retail Store
+ORD00658,2025-04-21,Nashik,Aarav Shah,P008,4,1800,0.05,Retail Store
+ORD00659,2025-01-24,Nagpur,Isha Deshmukh,P015,3,2100,0.0,Corporate
+ORD00660,2025-10-29,Pune,Kabir Joshi,P009,1,7800,0.15,Corporate
+ORD00661,2025-01-25,Kolhapur,Meera Kulkarni,P009,6,7800,0.15,Corporate
+ORD00662,2025-10-24,Pune,Isha Deshmukh,P003,4,1450,0.02,Corporate
+ORD00663,2025-11-04,Nagpur,Kabir Joshi,P010,5,6200,0.12,Corporate
+ORD00664,2025-05-08,Nashik,Isha Deshmukh,P005,2,14500,0.1,Online
+ORD00665,2025-03-12,Kolhapur,Rohan Patil,P007,3,2400,0.08,Corporate
+ORD00666,2025-10-11,Kolhapur,Sana Khan,P011,1,1250,0.05,Retail Store
+ORD00667,2025-12-18,Mumbai,Kabir Joshi,P006,6,3200,0.02,Corporate
+ORD00668,2025-12-22,Nashik,Kabir Joshi,P011,2,1250,0.0,Retail Store
+ORD00669,2025-10-26,Kolhapur,Rohan Patil,P010,6,6200,0.12,Retail Store
+ORD00670,2025-01-07,Mumbai,Aarav Shah,P009,1,7800,0.12,Corporate
+ORD00671,2025-01-29,Nashik,Sana Khan,P004,1,950,0.02,Retail Store
+ORD00672,2025-03-16,Mumbai,Kabir Joshi,P014,1,390,0.08,Online
+ORD00673,2025-07-03,Kolhapur,Isha Deshmukh,P014,2,390,0.05,Online
+ORD00674,2025-09-19,Pune,Isha Deshmukh,P013,4,160,0.08,Retail Store
+ORD00675,2025-08-02,Kolhapur,Aarav Shah,P013,8,160,0.1,Online
+ORD00676,2025-05-09,Mumbai,Sana Khan,P004,3,950,0.15,Corporate
+ORD00677,2025-12-30,Mumbai,Rohan Patil,P011,2,1250,0.05,Retail Store
+ORD00678,2025-04-01,Kolhapur,Aarav Shah,P011,1,1250,0.02,Retail Store
+ORD00679,2025-01-21,Mumbai,Meera Kulkarni,P007,1,2400,0.08,Corporate
+ORD00680,2025-05-11,Pune,Meera Kulkarni,P001,2,650,0.02,Retail Store
+ORD00681,2025-11-02,Nagpur,Kabir Joshi,P001,4,650,0.08,Corporate
+ORD00682,2025-07-03,Kolhapur,Meera Kulkarni,P002,4,1850,0.1,Online
+ORD00683,2025-09-24,Nagpur,Kabir Joshi,P002,4,1850,0.02,Corporate
+ORD00684,2025-07-26,Nashik,Rohan Patil,P002,2,1850,0.05,Retail Store
+ORD00685,2025-05-31,Kolhapur,Sana Khan,P004,8,950,0.15,Online
+ORD00686,2025-02-28,Kolhapur,Kabir Joshi,P011,2,1250,0.05,Online
+ORD00687,2025-01-21,Pune,Isha Deshmukh,P011,5,1250,0.12,Retail Store
+ORD00688,2025-10-04,Kolhapur,Kabir Joshi,P012,1,220,0.1,Retail Store
+ORD00689,2025-09-07,Nashik,Kabir Joshi,P001,1,650,0.05,Online
+ORD00690,2025-02-19,Pune,Meera Kulkarni,P003,8,1450,0.0,Corporate
+ORD00691,2025-11-19,Pune,Meera Kulkarni,P013,1,160,0.12,Corporate
+ORD00692,2025-12-26,Pune,Sana Khan,P015,8,2100,0.12,Corporate
+ORD00693,2025-03-20,Pune,Aarav Shah,P001,2,650,0.1,Online
+ORD00694,2025-01-28,Kolhapur,Meera Kulkarni,P003,4,1450,0.0,Retail Store
+ORD00695,2025-07-28,Nagpur,Rohan Patil,P007,2,2400,0.12,Online
+ORD00696,2025-07-19,Kolhapur,Aarav Shah,P011,1,1250,0.0,Corporate
+ORD00697,2025-10-27,Nashik,Kabir Joshi,P001,3,650,0.0,Online
+ORD00698,2025-05-29,Nashik,Isha Deshmukh,P013,3,160,0.0,Retail Store
+ORD00699,2025-07-22,Mumbai,Kabir Joshi,P014,3,390,0.15,Online
+ORD00700,2025-03-11,Mumbai,Rohan Patil,P012,2,220,0.08,Corporate
+ORD00701,2025-11-28,Kolhapur,Kabir Joshi,P006,8,3200,0.0,Online
+ORD00702,2025-03-05,Kolhapur,Kabir Joshi,P001,1,650,0.12,Online
+ORD00703,2025-06-06,Mumbai,Isha Deshmukh,P004,4,950,0.1,Corporate
+ORD00704,2025-09-20,Kolhapur,Rohan Patil,P003,1,1450,0.05,Online
+ORD00705,2025-02-28,Kolhapur,Isha Deshmukh,P003,3,1450,0.0,Corporate
+ORD00706,2025-10-09,Nashik,Aarav Shah,P002,1,1850,0.0,Online
+ORD00707,2025-10-25,Mumbai,Sana Khan,P008,8,1800,0.1,Corporate
+ORD00708,2025-05-01,Mumbai,Rohan Patil,P002,1,1850,0.0,Retail Store
+ORD00709,2025-08-19,Kolhapur,Meera Kulkarni,P006,3,3200,0.08,Corporate
+ORD00710,2025-10-18,Mumbai,Aarav Shah,P006,4,3200,0.12,Retail Store
+ORD00711,2025-05-07,Nashik,Rohan Patil,P013,1,160,0.12,Online
+ORD00712,2025-12-14,Nagpur,Isha Deshmukh,P012,2,220,0.15,Retail Store
+ORD00713,2025-06-06,Kolhapur,Aarav Shah,P008,3,1800,0.02,Retail Store
+ORD00714,2025-03-13,Pune,Sana Khan,P015,2,2100,0.08,Online
+ORD00715,2025-01-10,Kolhapur,Kabir Joshi,P014,2,390,0.0,Retail Store
+ORD00716,2025-10-30,Kolhapur,Kabir Joshi,P004,6,950,0.08,Retail Store
+ORD00717,2025-12-01,Mumbai,Kabir Joshi,P013,1,160,0.12,Corporate
+ORD00718,2025-05-29,Nagpur,Rohan Patil,P003,2,1450,0.0,Corporate
+ORD00719,2025-01-06,Kolhapur,Meera Kulkarni,P011,1,1250,0.02,Retail Store
+ORD00720,2025-03-23,Nagpur,Rohan Patil,P003,3,1450,0.02,Online
+ORD00721,2025-04-23,Nashik,Rohan Patil,P013,2,160,0.0,Online
+ORD00722,2025-01-22,Nagpur,Isha Deshmukh,P011,1,1250,0.1,Retail Store
+ORD00723,2025-01-24,Pune,Sana Khan,P001,10,650,0.1,Corporate
+ORD00724,2025-11-21,Kolhapur,Kabir Joshi,P014,1,390,0.08,Corporate
+ORD00725,2025-03-31,Kolhapur,Sana Khan,P007,3,2400,0.1,Online
+ORD00726,2025-09-22,Kolhapur,Isha Deshmukh,P005,2,14500,0.05,Retail Store
+ORD00727,2025-06-26,Kolhapur,Meera Kulkarni,P008,4,1800,0.0,Retail Store
+ORD00728,2025-03-26,Mumbai,Meera Kulkarni,P004,1,950,0.08,Online
+ORD00729,2025-03-22,Mumbai,Isha Deshmukh,P006,3,3200,0.0,Retail Store
+ORD00730,2025-02-28,Mumbai,Kabir Joshi,P008,3,1800,0.15,Online
+ORD00731,2025-11-28,Pune,Meera Kulkarni,P014,2,390,0.05,Corporate
+ORD00732,2025-10-31,Kolhapur,Meera Kulkarni,P003,1,1450,0.0,Online
+ORD00733,2025-03-27,Kolhapur,Kabir Joshi,P005,6,14500,0.12,Corporate
+ORD00734,2025-01-10,Pune,Meera Kulkarni,P015,3,2100,0.08,Retail Store
+ORD00735,2025-11-07,Mumbai,Isha Deshmukh,P008,5,1800,0.02,Corporate
+ORD00736,2025-03-15,Kolhapur,Sana Khan,P013,3,160,0.02,Corporate
+ORD00737,2025-05-16,Nagpur,Kabir Joshi,P003,3,1450,0.1,Corporate
+ORD00738,2025-02-05,Pune,Aarav Shah,P004,2,950,0.02,Online
+ORD00739,2025-09-25,Mumbai,Kabir Joshi,P014,6,390,0.12,Online
+ORD00740,2025-04-01,Kolhapur,Kabir Joshi,P008,6,1800,0.0,Online
+ORD00741,2025-02-17,Nagpur,Kabir Joshi,P008,3,1800,0.0,Retail Store
+ORD00742,2025-07-09,Mumbai,Isha Deshmukh,P014,1,390,0.12,Retail Store
+ORD00743,2025-06-29,Nagpur,Meera Kulkarni,P010,4,6200,0.0,Retail Store
+ORD00744,2025-09-02,Nashik,Kabir Joshi,P013,1,160,0.0,Corporate
+ORD00745,2025-07-29,Kolhapur,Kabir Joshi,P005,1,14500,0.0,Online
+ORD00746,2025-09-24,Nashik,Isha Deshmukh,P001,2,650,0.05,Retail Store
+ORD00747,2025-02-24,Nashik,Kabir Joshi,P003,2,1450,0.08,Retail Store
+ORD00748,2025-10-17,Mumbai,Isha Deshmukh,P006,3,3200,0.12,Corporate
+ORD00749,2025-10-13,Nashik,Rohan Patil,P008,1,1800,0.15,Corporate
+ORD00750,2025-06-26,Pune,Sana Khan,P013,3,160,0.02,Online
+ORD00751,2025-08-17,Pune,Meera Kulkarni,P013,3,160,0.02,Corporate
+ORD00752,2025-07-25,Mumbai,Isha Deshmukh,P013,2,160,0.0,Corporate
+ORD00753,2025-01-03,Nagpur,Kabir Joshi,P013,1,160,0.02,Retail Store
+ORD00754,2025-02-15,Pune,Kabir Joshi,P002,1,1850,0.1,Online
+ORD00755,2025-07-16,Kolhapur,Aarav Shah,P015,10,2100,0.08,Online
+ORD00756,2025-11-24,Kolhapur,Rohan Patil,P008,2,1800,0.05,Online
+ORD00757,2025-01-18,Kolhapur,Meera Kulkarni,P013,3,160,0.05,Corporate
+ORD00758,2025-01-19,Mumbai,Aarav Shah,P006,1,3200,0.0,Retail Store
+ORD00759,2025-07-24,Kolhapur,Meera Kulkarni,P006,3,3200,0.12,Corporate
+ORD00760,2025-01-08,Kolhapur,Rohan Patil,P012,3,220,0.0,Corporate
+ORD00761,2025-10-14,Nashik,Meera Kulkarni,P015,3,2100,0.1,Corporate
+ORD00762,2025-04-10,Nashik,Meera Kulkarni,P008,6,1800,0.0,Retail Store
+ORD00763,2025-09-17,Nashik,Aarav Shah,P002,3,1850,0.08,Corporate
+ORD00764,2025-05-12,Nagpur,Isha Deshmukh,P015,2,2100,0.08,Corporate
+ORD00765,2025-09-05,Nagpur,Sana Khan,P013,1,160,0.1,Retail Store
+ORD00766,2025-10-28,Nashik,Aarav Shah,P014,1,390,0.0,Retail Store
+ORD00767,2025-11-21,Nashik,Isha Deshmukh,P013,10,160,0.05,Retail Store
+ORD00768,2025-09-22,Mumbai,Rohan Patil,P009,1,7800,0.08,Online
+ORD00769,2025-07-24,Pune,Kabir Joshi,P011,4,1250,0.1,Online
+ORD00770,2025-09-01,Mumbai,Sana Khan,P006,2,3200,0.08,Corporate
+ORD00771,2025-04-08,Mumbai,Rohan Patil,P008,4,1800,0.05,Online
+ORD00772,2025-04-28,Mumbai,Aarav Shah,P004,5,950,0.1,Online
+ORD00773,2025-02-10,Kolhapur,Aarav Shah,P011,8,1250,0.15,Corporate
+ORD00774,2025-01-22,Nagpur,Kabir Joshi,P014,2,390,0.1,Retail Store
+ORD00775,2025-09-09,Nagpur,Meera Kulkarni,P003,10,1450,0.08,Corporate
+ORD00776,2025-03-07,Nagpur,Kabir Joshi,P001,2,650,0.12,Online
+ORD00777,2025-09-15,Nagpur,Aarav Shah,P006,2,3200,0.02,Corporate
+ORD00778,2025-09-23,Pune,Sana Khan,P008,2,1800,0.0,Online
+ORD00779,2025-07-14,Kolhapur,Rohan Patil,P010,1,6200,0.1,Online
+ORD00780,2025-10-08,Kolhapur,Rohan Patil,P005,1,14500,0.15,Retail Store
+ORD00781,2025-04-05,Nashik,Rohan Patil,P008,2,1800,0.12,Retail Store
+ORD00782,2025-05-24,Kolhapur,Sana Khan,P008,1,1800,0.02,Online
+ORD00783,2025-02-21,Kolhapur,Isha Deshmukh,P012,1,220,0.05,Retail Store
+ORD00784,2025-04-11,Nagpur,Aarav Shah,P003,4,1450,0.02,Online
+ORD00785,2025-08-04,Nagpur,Rohan Patil,P008,1,1800,0.1,Retail Store
+ORD00786,2025-10-15,Pune,Sana Khan,P014,3,390,0.12,Online
+ORD00787,2025-01-31,Pune,Isha Deshmukh,P004,4,950,0.15,Corporate
+ORD00788,2025-06-21,Nashik,Aarav Shah,P005,2,14500,0.08,Retail Store
+ORD00789,2025-03-04,Kolhapur,Kabir Joshi,P006,5,3200,0.05,Corporate
+ORD00790,2025-11-29,Nashik,Rohan Patil,P009,1,7800,0.08,Corporate
+ORD00791,2025-09-19,Pune,Isha Deshmukh,P008,4,1800,0.15,Corporate
+ORD00792,2025-05-27,Mumbai,Sana Khan,P008,3,1800,0.02,Retail Store
+ORD00793,2025-08-04,Pune,Aarav Shah,P011,3,1250,0.12,Online
+ORD00794,2025-06-25,Nashik,Kabir Joshi,P004,2,950,0.08,Corporate
+ORD00795,2025-07-22,Kolhapur,Kabir Joshi,P005,5,14500,0.1,Retail Store
+ORD00796,2025-07-31,Mumbai,Sana Khan,P003,1,1450,0.0,Online
+ORD00797,2025-12-05,Mumbai,Meera Kulkarni,P005,6,14500,0.0,Retail Store
+ORD00798,2025-02-22,Kolhapur,Aarav Shah,P002,1,1850,0.15,Online
+ORD00799,2025-07-23,Pune,Rohan Patil,P009,4,7800,0.0,Corporate
+ORD00800,2025-03-21,Nashik,Meera Kulkarni,P002,3,1850,0.12,Online
+ORD00801,2025-05-26,Kolhapur,Meera Kulkarni,P008,3,1800,0.02,Online
+ORD00802,2025-01-18,Nagpur,Isha Deshmukh,P011,2,1250,0.1,Corporate
+ORD00803,2025-05-20,Kolhapur,Kabir Joshi,P009,2,7800,0.02,Retail Store
+ORD00804,2025-11-20,Kolhapur,Sana Khan,P012,3,220,0.12,Corporate
+ORD00805,2025-10-01,Kolhapur,Meera Kulkarni,P005,6,14500,0.15,Online
+ORD00806,2025-08-15,Mumbai,Rohan Patil,P005,2,14500,0.08,Online
+ORD00807,2025-01-01,Nashik,Rohan Patil,P009,4,7800,0.02,Retail Store
+ORD00808,2025-10-01,Nagpur,Rohan Patil,P001,3,650,0.15,Online
+ORD00809,2025-08-09,Pune,Kabir Joshi,P013,1,160,0.05,Retail Store
+ORD00810,2025-04-07,Nagpur,Meera Kulkarni,P007,5,2400,0.12,Online
+ORD00811,2025-11-27,Nashik,Aarav Shah,P007,4,2400,0.05,Retail Store
+ORD00812,2025-11-17,Nashik,Sana Khan,P004,2,950,0.08,Corporate
+ORD00813,2025-09-30,Pune,Meera Kulkarni,P013,1,160,0.05,Online
+ORD00814,2025-05-29,Nashik,Sana Khan,P002,3,1850,0.15,Corporate
+ORD00815,2025-09-09,Pune,Kabir Joshi,P004,2,950,0.02,Online
+ORD00816,2025-04-06,Nagpur,Sana Khan,P002,1,1850,0.02,Online
+ORD00817,2025-04-30,Mumbai,Rohan Patil,P002,1,1850,0.15,Retail Store
+ORD00818,2025-06-09,Nagpur,Sana Khan,P013,4,160,0.1,Online
+ORD00819,2025-06-19,Pune,Rohan Patil,P002,5,1850,0.02,Retail Store
+ORD00820,2025-02-06,Nashik,Isha Deshmukh,P009,2,7800,0.05,Online
+ORD00821,2025-03-04,Nagpur,Meera Kulkarni,P013,3,160,0.12,Corporate
+ORD00822,2025-01-18,Kolhapur,Sana Khan,P004,2,950,0.0,Online
+ORD00823,2025-08-31,Nashik,Meera Kulkarni,P007,3,2400,0.08,Corporate
+ORD00824,2025-01-22,Nashik,Isha Deshmukh,P012,6,220,0.0,Corporate
+ORD00825,2025-06-02,Mumbai,Aarav Shah,P004,2,950,0.0,Online
+ORD00826,2025-11-21,Nashik,Kabir Joshi,P007,2,2400,0.02,Online
+ORD00827,2025-07-22,Kolhapur,Sana Khan,P013,1,160,0.0,Retail Store
+ORD00828,2025-12-19,Mumbai,Meera Kulkarni,P010,1,6200,0.0,Retail Store
+ORD00829,2025-02-16,Pune,Rohan Patil,P011,3,1250,0.0,Corporate
+ORD00830,2025-03-20,Mumbai,Isha Deshmukh,P012,2,220,0.0,Online
+ORD00831,2025-06-12,Nagpur,Sana Khan,P009,4,7800,0.1,Online
+ORD00832,2025-01-11,Nashik,Aarav Shah,P012,2,220,0.02,Retail Store
+ORD00833,2025-12-28,Mumbai,Kabir Joshi,P008,3,1800,0.15,Online
+ORD00834,2025-10-06,Nashik,Kabir Joshi,P006,2,3200,0.15,Corporate
+ORD00835,2025-03-24,Nashik,Rohan Patil,P002,2,1850,0.15,Corporate
+ORD00836,2025-07-07,Mumbai,Aarav Shah,P008,1,1800,0.12,Corporate
+ORD00837,2025-07-06,Pune,Sana Khan,P013,3,160,0.1,Corporate
+ORD00838,2025-07-18,Kolhapur,Meera Kulkarni,P004,2,950,0.15,Corporate
+ORD00839,2025-05-25,Pune,Aarav Shah,P006,2,3200,0.1,Corporate
+ORD00840,2025-12-04,Mumbai,Aarav Shah,P002,1,1850,0.02,Online
+ORD00841,2025-02-24,Kolhapur,Sana Khan,P008,1,1800,0.0,Retail Store
+ORD00842,2025-12-03,Pune,Rohan Patil,P008,2,1800,0.08,Online
+ORD00843,2025-11-07,Nagpur,Aarav Shah,P012,1,220,0.05,Retail Store
+ORD00844,2025-11-24,Nashik,Sana Khan,P001,2,650,0.12,Online
+ORD00845,2025-11-12,Nashik,Aarav Shah,P005,2,14500,0.0,Online
+ORD00846,2025-09-23,Kolhapur,Isha Deshmukh,P002,1,1850,0.05,Online
+ORD00847,2025-04-09,Kolhapur,Sana Khan,P009,3,7800,0.02,Corporate
+ORD00848,2025-08-01,Nagpur,Sana Khan,P012,1,220,0.1,Corporate
+ORD00849,2025-08-07,Kolhapur,Isha Deshmukh,P015,1,2100,0.02,Corporate
+ORD00850,2025-06-22,Nashik,Rohan Patil,P011,1,1250,0.15,Corporate
+ORD00851,2025-06-16,Nashik,Kabir Joshi,P014,2,390,0.12,Online
+ORD00852,2025-10-16,Nashik,Isha Deshmukh,P009,1,7800,0.08,Retail Store
+ORD00853,2025-07-23,Kolhapur,Aarav Shah,P001,3,650,0.08,Corporate
+ORD00854,2025-03-11,Mumbai,Meera Kulkarni,P015,2,2100,0.08,Retail Store
+ORD00855,2025-01-12,Kolhapur,Kabir Joshi,P013,4,160,0.08,Corporate
+ORD00856,2025-10-20,Pune,Isha Deshmukh,P015,3,2100,0.0,Retail Store
+ORD00857,2025-03-21,Mumbai,Rohan Patil,P003,1,1450,0.05,Retail Store
+ORD00858,2025-02-17,Pune,Sana Khan,P010,2,6200,0.05,Retail Store
+ORD00859,2025-09-05,Kolhapur,Sana Khan,P003,2,1450,0.0,Retail Store
+ORD00860,2025-01-20,Pune,Aarav Shah,P012,4,220,0.12,Retail Store
+ORD00861,2025-06-28,Pune,Meera Kulkarni,P015,4,2100,0.12,Corporate
+ORD00862,2025-12-01,Nagpur,Aarav Shah,P014,3,390,0.0,Retail Store
+ORD00863,2025-09-26,Nashik,Kabir Joshi,P001,2,650,0.02,Corporate
+ORD00864,2025-04-24,Nagpur,Kabir Joshi,P003,1,1450,0.12,Corporate
+ORD00865,2025-09-16,Nagpur,Meera Kulkarni,P002,1,1850,0.08,Online
+ORD00866,2025-06-22,Kolhapur,Isha Deshmukh,P002,2,1850,0.0,Retail Store
+ORD00867,2025-02-13,Mumbai,Isha Deshmukh,P007,2,2400,0.02,Corporate
+ORD00868,2025-04-12,Kolhapur,Kabir Joshi,P008,2,1800,0.05,Corporate
+ORD00869,2025-09-26,Nagpur,Rohan Patil,P004,1,950,0.08,Corporate
+ORD00870,2025-10-22,Nagpur,Rohan Patil,P002,1,1850,0.12,Retail Store
+ORD00871,2025-04-08,Nashik,Meera Kulkarni,P006,2,3200,0.0,Retail Store
+ORD00872,2025-11-12,Kolhapur,Meera Kulkarni,P014,10,390,0.15,Retail Store
+ORD00873,2025-01-23,Nashik,Meera Kulkarni,P015,4,2100,0.05,Corporate
+ORD00874,2025-02-13,Kolhapur,Meera Kulkarni,P002,4,1850,0.05,Retail Store
+ORD00875,2025-01-08,Nashik,Isha Deshmukh,P006,3,3200,0.0,Retail Store
+ORD00876,2025-01-12,Mumbai,Kabir Joshi,P006,1,3200,0.05,Corporate
+ORD00877,2025-05-13,Pune,Isha Deshmukh,P009,2,7800,0.02,Corporate
+ORD00878,2025-12-06,Pune,Rohan Patil,P009,1,7800,0.02,Online
+ORD00879,2025-12-23,Pune,Aarav Shah,P010,1,6200,0.15,Retail Store
+ORD00880,2025-12-05,Pune,Aarav Shah,P005,3,14500,0.1,Retail Store
+ORD00881,2025-11-29,Kolhapur,Sana Khan,P007,1,2400,0.12,Online
+ORD00882,2025-06-11,Mumbai,Meera Kulkarni,P008,5,1800,0.0,Corporate
+ORD00883,2025-08-23,Pune,Meera Kulkarni,P009,6,7800,0.0,Corporate
+ORD00884,2025-06-06,Pune,Rohan Patil,P006,2,3200,0.02,Corporate
+ORD00885,2025-06-30,Kolhapur,Rohan Patil,P006,3,3200,0.05,Online
+ORD00886,2025-11-17,Kolhapur,Rohan Patil,P005,5,14500,0.0,Online
+ORD00887,2025-03-19,Pune,Sana Khan,P006,5,3200,0.02,Retail Store
+ORD00888,2025-09-24,Nagpur,Meera Kulkarni,P011,3,1250,0.05,Corporate
+ORD00889,2025-03-20,Nagpur,Kabir Joshi,P007,8,2400,0.1,Online
+ORD00890,2025-04-16,Mumbai,Rohan Patil,P011,1,1250,0.05,Corporate
+ORD00891,2025-12-28,Nagpur,Meera Kulkarni,P015,2,2100,0.02,Corporate
+ORD00892,2025-10-17,Kolhapur,Kabir Joshi,P015,1,2100,0.0,Corporate
+ORD00893,2025-03-02,Pune,Rohan Patil,P003,2,1450,0.02,Retail Store
+ORD00894,2025-07-30,Mumbai,Meera Kulkarni,P005,2,14500,0.08,Online
+ORD00895,2025-03-09,Kolhapur,Kabir Joshi,P003,1,1450,0.08,Corporate
+ORD00896,2025-04-29,Nashik,Aarav Shah,P010,1,6200,0.0,Corporate
+ORD00897,2025-09-02,Nashik,Meera Kulkarni,P003,2,1450,0.15,Retail Store
+ORD00898,2025-09-09,Mumbai,Aarav Shah,P008,1,1800,0.05,Retail Store
+ORD00899,2025-01-08,Mumbai,Sana Khan,P015,1,2100,0.12,Corporate
+ORD00900,2025-04-14,Nagpur,Kabir Joshi,P013,1,160,0.02,Retail Store
+ORD00901,2025-12-19,Nagpur,Isha Deshmukh,P006,5,3200,0.05,Online
+ORD00902,2025-11-08,Nagpur,Kabir Joshi,P012,4,220,0.1,Corporate
+ORD00903,2025-10-20,Kolhapur,Aarav Shah,P010,2,6200,0.0,Retail Store
+ORD00904,2025-08-22,Kolhapur,Kabir Joshi,P014,5,390,0.05,Retail Store
+ORD00905,2025-01-21,Mumbai,Rohan Patil,P009,2,7800,0.0,Retail Store
+ORD00906,2025-07-23,Nagpur,Meera Kulkarni,P015,2,2100,0.08,Retail Store
+ORD00907,2025-05-31,Nagpur,Sana Khan,P010,6,6200,0.02,Retail Store
+ORD00908,2025-02-16,Kolhapur,Sana Khan,P012,2,220,0.02,Corporate
+ORD00909,2025-03-11,Pune,Meera Kulkarni,P007,2,2400,0.15,Retail Store
+ORD00910,2025-10-30,Nagpur,Aarav Shah,P015,3,2100,0.05,Retail Store
+ORD00911,2025-06-15,Pune,Aarav Shah,P012,3,220,0.02,Online
+ORD00912,2025-12-28,Kolhapur,Sana Khan,P008,3,1800,0.0,Retail Store
+ORD00913,2025-09-19,Kolhapur,Isha Deshmukh,P010,6,6200,0.12,Online
+ORD00914,2025-03-29,Mumbai,Meera Kulkarni,P015,2,2100,0.02,Online
+ORD00915,2025-12-31,Nagpur,Rohan Patil,P001,2,650,0.08,Corporate
+ORD00916,2025-04-03,Pune,Kabir Joshi,P002,5,1850,0.05,Retail Store
+ORD00917,2025-01-07,Kolhapur,Aarav Shah,P008,2,1800,0.15,Corporate
+ORD00918,2025-09-10,Nagpur,Isha Deshmukh,P004,1,950,0.15,Retail Store
+ORD00919,2025-02-10,Kolhapur,Rohan Patil,P010,3,6200,0.05,Corporate
+ORD00920,2025-11-18,Pune,Meera Kulkarni,P009,4,7800,0.05,Online
+ORD00921,2025-01-29,Pune,Sana Khan,P011,2,1250,0.02,Corporate
+ORD00922,2025-11-05,Pune,Aarav Shah,P005,2,14500,0.0,Retail Store
+ORD00923,2025-04-02,Nagpur,Sana Khan,P003,3,1450,0.02,Corporate
+ORD00924,2025-07-04,Nashik,Rohan Patil,P015,1,2100,0.08,Retail Store
+ORD00925,2025-02-04,Nashik,Isha Deshmukh,P013,2,160,0.0,Online
+ORD00926,2025-03-04,Kolhapur,Isha Deshmukh,P012,5,220,0.1,Corporate
+ORD00927,2025-04-18,Pune,Kabir Joshi,P012,1,220,0.0,Corporate
+ORD00928,2025-11-19,Kolhapur,Sana Khan,P009,10,7800,0.15,Retail Store
+ORD00929,2025-08-07,Kolhapur,Kabir Joshi,P010,5,6200,0.08,Corporate
+ORD00930,2025-07-01,Kolhapur,Sana Khan,P015,1,2100,0.15,Corporate
+ORD00931,2025-09-12,Nashik,Meera Kulkarni,P008,4,1800,0.05,Online
+ORD00932,2025-03-02,Mumbai,Kabir Joshi,P001,2,650,0.0,Retail Store
+ORD00933,2025-07-31,Pune,Sana Khan,P001,2,650,0.05,Online
+ORD00934,2025-12-20,Nashik,Rohan Patil,P005,1,14500,0.0,Corporate
+ORD00935,2025-10-09,Nashik,Rohan Patil,P006,4,3200,0.0,Retail Store
+ORD00936,2025-10-19,Mumbai,Rohan Patil,P010,8,6200,0.02,Retail Store
+ORD00937,2025-12-11,Mumbai,Isha Deshmukh,P008,6,1800,0.0,Online
+ORD00938,2025-11-18,Nagpur,Isha Deshmukh,P008,5,1800,0.1,Corporate
+ORD00939,2025-01-29,Kolhapur,Kabir Joshi,P014,2,390,0.1,Online
+ORD00940,2025-04-17,Pune,Meera Kulkarni,P010,3,6200,0.1,Retail Store
+ORD00941,2025-01-16,Kolhapur,Kabir Joshi,P006,10,3200,0.02,Retail Store
+ORD00942,2025-04-06,Nashik,Sana Khan,P010,1,6200,0.08,Online
+ORD00943,2025-05-20,Nashik,Isha Deshmukh,P007,1,2400,0.05,Retail Store
+ORD00944,2025-04-21,Nashik,Aarav Shah,P009,2,7800,0.0,Online
+ORD00945,2025-02-17,Kolhapur,Meera Kulkarni,P008,2,1800,0.15,Online
+ORD00946,2025-06-24,Nashik,Meera Kulkarni,P015,2,2100,0.08,Online
+ORD00947,2025-09-22,Pune,Isha Deshmukh,P011,10,1250,0.05,Retail Store
+ORD00948,2025-09-25,Kolhapur,Aarav Shah,P002,1,1850,0.0,Retail Store
+ORD00949,2025-08-28,Pune,Kabir Joshi,P015,1,2100,0.08,Retail Store
+ORD00950,2025-11-24,Mumbai,Rohan Patil,P015,1,2100,0.05,Retail Store
+ORD00951,2025-09-30,Nashik,Meera Kulkarni,P006,4,3200,0.0,Online
+ORD00952,2025-05-21,Mumbai,Kabir Joshi,P002,1,1850,0.0,Retail Store
+ORD00953,2025-10-09,Kolhapur,Meera Kulkarni,P006,1,3200,0.08,Online
+ORD00954,2025-02-06,Kolhapur,Isha Deshmukh,P005,3,14500,0.1,Online
+ORD00955,2025-03-08,Pune,Isha Deshmukh,P001,2,650,0.0,Online
+ORD00956,2025-02-14,Kolhapur,Rohan Patil,P007,2,2400,0.15,Retail Store
+ORD00957,2025-06-20,Nagpur,Kabir Joshi,P014,1,390,0.0,Online
+ORD00958,2025-02-17,Pune,Isha Deshmukh,P014,4,390,0.15,Retail Store
+ORD00959,2025-12-17,Nagpur,Meera Kulkarni,P011,3,1250,0.15,Online
+ORD00960,2025-03-15,Nashik,Isha Deshmukh,P014,5,390,0.08,Online
+ORD00961,2025-12-25,Nagpur,Isha Deshmukh,P015,3,2100,0.1,Online
+ORD00962,2025-02-03,Nagpur,Meera Kulkarni,P008,1,1800,0.15,Retail Store
+ORD00963,2025-06-28,Nagpur,Sana Khan,P010,3,6200,0.0,Online
+ORD00964,2025-06-16,Kolhapur,Isha Deshmukh,P009,3,7800,0.08,Retail Store
+ORD00965,2025-10-30,Kolhapur,Meera Kulkarni,P007,1,2400,0.05,Retail Store
+ORD00966,2025-07-16,Nagpur,Kabir Joshi,P002,2,1850,0.12,Retail Store
+ORD00967,2025-10-06,Kolhapur,Isha Deshmukh,P012,1,220,0.0,Online
+ORD00968,2025-10-31,Nagpur,Meera Kulkarni,P010,2,6200,0.0,Retail Store
+ORD00969,2025-07-27,Nashik,Isha Deshmukh,P002,3,1850,0.12,Corporate
+ORD00970,2025-12-05,Kolhapur,Sana Khan,P001,1,650,0.02,Online
+ORD00971,2025-03-17,Nagpur,Kabir Joshi,P011,1,1250,0.08,Corporate
+ORD00972,2025-08-17,Nashik,Kabir Joshi,P004,1,950,0.1,Corporate
+ORD00973,2025-06-05,Nashik,Aarav Shah,P015,6,2100,0.12,Corporate
+ORD00974,2025-01-05,Mumbai,Rohan Patil,P010,10,6200,0.12,Online
+ORD00975,2025-07-09,Pune,Sana Khan,P015,2,2100,0.0,Corporate
+ORD00976,2025-07-03,Mumbai,Isha Deshmukh,P002,5,1850,0.0,Corporate
+ORD00977,2025-10-30,Nagpur,Isha Deshmukh,P007,3,2400,0.12,Retail Store
+ORD00978,2025-10-07,Mumbai,Meera Kulkarni,P004,3,950,0.15,Corporate
+ORD00979,2025-07-16,Mumbai,Rohan Patil,P014,6,390,0.12,Corporate
+ORD00980,2025-03-06,Mumbai,Sana Khan,P003,1,1450,0.0,Retail Store
+ORD00981,2025-12-03,Pune,Meera Kulkarni,P007,8,2400,0.02,Corporate
+ORD00982,2025-08-01,Kolhapur,Meera Kulkarni,P014,2,390,0.12,Retail Store
+ORD00983,2025-09-18,Nagpur,Rohan Patil,P007,3,2400,0.15,Online
+ORD00984,2025-04-06,Mumbai,Sana Khan,P007,3,2400,0.15,Corporate
+ORD00985,2025-05-18,Pune,Aarav Shah,P007,6,2400,0.1,Corporate
+ORD00986,2025-09-05,Pune,Meera Kulkarni,P012,2,220,0.15,Corporate
+ORD00987,2025-09-27,Nagpur,Kabir Joshi,P014,10,390,0.08,Online
+ORD00988,2025-09-25,Nagpur,Sana Khan,P015,3,2100,0.05,Corporate
+ORD00989,2025-12-06,Kolhapur,Aarav Shah,P011,1,1250,0.08,Retail Store
+ORD00990,2025-10-01,Kolhapur,Isha Deshmukh,P013,1,160,0.15,Corporate
+ORD00991,2025-06-19,Nashik,Meera Kulkarni,P007,2,2400,0.08,Online
+ORD00992,2025-12-22,Kolhapur,Rohan Patil,P015,3,2100,0.08,Online
+ORD00993,2025-11-19,Nashik,Sana Khan,P008,3,1800,0.0,Corporate
+ORD00994,2025-01-14,Kolhapur,Aarav Shah,P005,2,14500,0.02,Retail Store
+ORD00995,2025-05-10,Nashik,Aarav Shah,P003,3,1450,0.08,Corporate
+ORD00996,2025-02-27,Nagpur,Rohan Patil,P010,1,6200,0.02,Online
+ORD00997,2025-05-14,Mumbai,Kabir Joshi,P013,3,160,0.15,Online
+ORD00998,2025-06-25,Nagpur,Isha Deshmukh,P002,8,1850,0.02,Retail Store
+ORD00999,2025-05-02,Mumbai,Kabir Joshi,P011,2,1250,0.02,Corporate
+ORD01000,2025-06-26,Pune,Meera Kulkarni,P001,3,650,0.0,Retail Store
+ORD01001,2025-07-24,Nagpur,Sana Khan,P008,2,1800,0.05,Corporate
+ORD01002,2025-07-19,Pune,Rohan Patil,P008,1,1800,0.12,Retail Store
+ORD01003,2025-07-15,Pune,Kabir Joshi,P011,2,1250,0.0,Corporate
+ORD01004,2025-07-01,Nashik,Rohan Patil,P014,2,390,0.08,Retail Store
+ORD01005,2025-02-20,Nagpur,Sana Khan,P005,3,14500,0.12,Corporate
+ORD01006,2025-05-04,Kolhapur,Rohan Patil,P012,3,220,0.05,Corporate
+ORD01007,2025-12-20,Pune,Aarav Shah,P003,2,1450,0.0,Online
+ORD01008,2025-07-30,Nashik,Meera Kulkarni,P002,2,1850,0.15,Corporate
+ORD01009,2025-05-26,Kolhapur,Aarav Shah,P005,1,14500,0.0,Online
+ORD01010,2025-11-01,Kolhapur,Sana Khan,P011,5,1250,0.05,Online
+ORD01011,2025-12-29,Nagpur,Sana Khan,P002,1,1850,0.02,Corporate
+ORD01012,2025-10-17,Mumbai,Rohan Patil,P013,8,160,0.0,Retail Store
+ORD01013,2025-08-28,Nashik,Isha Deshmukh,P011,6,1250,0.15,Corporate
+ORD01014,2025-12-08,Mumbai,Aarav Shah,P013,4,160,0.08,Retail Store
+ORD01015,2025-02-01,Nashik,Rohan Patil,P007,2,2400,0.0,Online
+ORD01016,2025-08-14,Kolhapur,Isha Deshmukh,P002,2,1850,0.05,Online
+ORD01017,2025-11-27,Mumbai,Kabir Joshi,P008,1,1800,0.12,Corporate
+ORD01018,2025-02-24,Pune,Aarav Shah,P015,2,2100,0.08,Online
+ORD01019,2025-02-06,Pune,Isha Deshmukh,P010,3,6200,0.15,Online
+ORD01020,2025-12-01,Nagpur,Rohan Patil,P011,1,1250,0.0,Online
+ORD01021,2025-12-25,Kolhapur,Sana Khan,P006,6,3200,0.0,Retail Store
+ORD01022,2025-09-02,Kolhapur,Meera Kulkarni,P007,2,2400,0.0,Online
+ORD01023,2025-07-16,Pune,Kabir Joshi,P012,4,220,0.15,Corporate
+ORD01024,2025-07-03,Pune,Sana Khan,P006,3,3200,0.12,Corporate
+ORD01025,2025-02-16,Pune,Isha Deshmukh,P006,2,3200,0.1,Retail Store
+ORD01026,2025-11-28,Nagpur,Sana Khan,P004,1,950,0.0,Online
+ORD01027,2025-06-03,Nashik,Isha Deshmukh,P012,2,220,0.0,Online
+ORD01028,2025-11-20,Pune,Meera Kulkarni,P008,4,1800,0.02,Online
+ORD01029,2025-10-31,Kolhapur,Sana Khan,P004,2,950,0.0,Retail Store
+ORD01030,2025-09-13,Pune,Aarav Shah,P009,8,7800,0.15,Retail Store
+ORD01031,2025-01-29,Nagpur,Aarav Shah,P006,4,3200,0.0,Online
+ORD01032,2025-12-01,Kolhapur,Meera Kulkarni,P011,2,1250,0.02,Online
+ORD01033,2025-01-19,Nagpur,Kabir Joshi,P012,1,220,0.0,Online
+ORD01034,2025-05-05,Mumbai,Sana Khan,P012,3,220,0.0,Online
+ORD01035,2025-06-07,Kolhapur,Meera Kulkarni,P014,4,390,0.15,Corporate
+ORD01036,2025-02-02,Nagpur,Kabir Joshi,P014,4,390,0.0,Corporate
+ORD01037,2025-04-23,Nashik,Sana Khan,P002,4,1850,0.12,Corporate
+ORD01038,2025-07-25,Nashik,Meera Kulkarni,P006,1,3200,0.02,Online
+ORD01039,2025-10-31,Nashik,Meera Kulkarni,P003,2,1450,0.0,Retail Store
+ORD01040,2025-03-28,Nagpur,Meera Kulkarni,P012,2,220,0.02,Corporate
+ORD01041,2025-01-21,Mumbai,Aarav Shah,P003,1,1450,0.12,Retail Store
+ORD01042,2025-02-11,Kolhapur,Rohan Patil,P001,1,650,0.0,Retail Store
+ORD01043,2025-12-22,Mumbai,Meera Kulkarni,P013,4,160,0.15,Online
+ORD01044,2025-11-24,Mumbai,Meera Kulkarni,P005,2,14500,0.12,Corporate
+ORD01045,2025-12-21,Kolhapur,Aarav Shah,P001,3,650,0.15,Corporate
+ORD01046,2025-06-04,Mumbai,Aarav Shah,P006,2,3200,0.05,Corporate
+ORD01047,2025-02-18,Nagpur,Sana Khan,P010,2,6200,0.05,Corporate
+ORD01048,2025-04-17,Mumbai,Sana Khan,P005,1,14500,0.0,Retail Store
+ORD01049,2025-09-12,Pune,Sana Khan,P003,1,1450,0.0,Retail Store
+ORD01050,2025-05-26,Kolhapur,Isha Deshmukh,P004,2,950,0.1,Online
+ORD01051,2025-02-23,Mumbai,Aarav Shah,P012,1,220,0.02,Retail Store
+ORD01052,2025-09-21,Nagpur,Kabir Joshi,P002,1,1850,0.05,Corporate
+ORD01053,2025-06-16,Mumbai,Aarav Shah,P007,1,2400,0.1,Retail Store
+ORD01054,2025-04-27,Mumbai,Isha Deshmukh,P002,1,1850,0.12,Online
+ORD01055,2025-02-07,Nagpur,Meera Kulkarni,P008,3,1800,0.0,Online
+ORD01056,2025-11-09,Mumbai,Isha Deshmukh,P008,1,1800,0.1,Corporate
+ORD01057,2025-04-10,Mumbai,Rohan Patil,P011,2,1250,0.08,Online
+ORD01058,2025-01-17,Mumbai,Aarav Shah,P012,3,220,0.08,Retail Store
+ORD01059,2025-08-23,Mumbai,Rohan Patil,P007,1,2400,0.1,Corporate
+ORD01060,2025-03-22,Kolhapur,Kabir Joshi,P013,4,160,0.02,Online
+ORD01061,2025-02-14,Mumbai,Kabir Joshi,P007,5,2400,0.15,Retail Store
+ORD01062,2025-08-25,Mumbai,Meera Kulkarni,P005,1,14500,0.12,Retail Store
+ORD01063,2025-08-11,Kolhapur,Aarav Shah,P010,1,6200,0.02,Retail Store
+ORD01064,2025-01-23,Nagpur,Kabir Joshi,P001,10,650,0.0,Retail Store
+ORD01065,2025-09-03,Nagpur,Isha Deshmukh,P013,4,160,0.0,Online
+ORD01066,2025-02-12,Mumbai,Meera Kulkarni,P009,4,7800,0.12,Retail Store
+ORD01067,2025-06-01,Pune,Isha Deshmukh,P004,3,950,0.0,Corporate
+ORD01068,2025-06-06,Nagpur,Isha Deshmukh,P003,3,1450,0.0,Online
+ORD01069,2025-12-27,Nagpur,Sana Khan,P007,1,2400,0.1,Corporate
+ORD01070,2025-01-01,Nashik,Kabir Joshi,P014,3,390,0.12,Online
+ORD01071,2025-06-01,Pune,Kabir Joshi,P007,4,2400,0.05,Retail Store
+ORD01072,2025-01-29,Pune,Aarav Shah,P009,6,7800,0.1,Retail Store
+ORD01073,2025-07-07,Nashik,Meera Kulkarni,P008,3,1800,0.1,Corporate
+ORD01074,2025-10-14,Mumbai,Rohan Patil,P012,1,220,0.05,Online
+ORD01075,2025-10-04,Mumbai,Rohan Patil,P002,3,1850,0.05,Retail Store
+ORD01076,2025-05-17,Pune,Aarav Shah,P009,3,7800,0.08,Retail Store
+ORD01077,2025-06-26,Nagpur,Sana Khan,P008,2,1800,0.0,Corporate
+ORD01078,2025-12-14,Nagpur,Kabir Joshi,P014,2,390,0.08,Retail Store
+ORD01079,2025-12-11,Mumbai,Isha Deshmukh,P012,4,220,0.0,Online
+ORD01080,2025-02-11,Pune,Aarav Shah,P007,5,2400,0.08,Online
+ORD01081,2025-05-22,Mumbai,Meera Kulkarni,P002,3,1850,0.15,Corporate
+ORD01082,2025-11-18,Nagpur,Rohan Patil,P001,1,650,0.02,Retail Store
+ORD01083,2025-08-16,Mumbai,Aarav Shah,P012,3,220,0.08,Online
+ORD01084,2025-04-29,Nagpur,Kabir Joshi,P014,6,390,0.1,Retail Store
+ORD01085,2025-12-02,Kolhapur,Sana Khan,P011,4,1250,0.15,Corporate
+ORD01086,2025-09-29,Nashik,Kabir Joshi,P014,2,390,0.15,Online
+ORD01087,2025-06-06,Nagpur,Rohan Patil,P003,4,1450,0.05,Retail Store
+ORD01088,2025-01-25,Mumbai,Kabir Joshi,P003,2,1450,0.15,Online
+ORD01089,2025-12-31,Mumbai,Meera Kulkarni,P009,1,7800,0.02,Online
+ORD01090,2025-03-01,Nagpur,Rohan Patil,P001,10,650,0.02,Retail Store
+ORD01091,2025-04-05,Nashik,Rohan Patil,P004,3,950,0.0,Online
+ORD01092,2025-07-10,Kolhapur,Rohan Patil,P008,2,1800,0.02,Online
+ORD01093,2025-01-13,Nagpur,Rohan Patil,P007,6,2400,0.02,Online
+ORD01094,2025-01-03,Nashik,Isha Deshmukh,P012,2,220,0.1,Retail Store
+ORD01095,2025-10-21,Nashik,Sana Khan,P011,1,1250,0.15,Online
+ORD01096,2025-09-03,Nashik,Aarav Shah,P015,1,2100,0.0,Retail Store
+ORD01097,2025-11-13,Pune,Rohan Patil,P014,1,390,0.1,Online
+ORD01098,2025-11-08,Nashik,Meera Kulkarni,P011,1,1250,0.05,Online
+ORD01099,2025-02-12,Kolhapur,Isha Deshmukh,P009,5,7800,0.0,Online
+ORD01100,2025-09-09,Nashik,Isha Deshmukh,P006,3,3200,0.0,Online
+ORD01101,2025-08-07,Nashik,Rohan Patil,P006,2,3200,0.0,Retail Store
+ORD01102,2025-06-07,Mumbai,Sana Khan,P008,5,1800,0.0,Retail Store
+ORD01103,2025-08-01,Nagpur,Sana Khan,P013,2,160,0.02,Retail Store
+ORD01104,2025-03-13,Mumbai,Meera Kulkarni,P014,3,390,0.0,Retail Store
+ORD01105,2025-09-01,Pune,Kabir Joshi,P014,2,390,0.1,Retail Store
+ORD01106,2025-02-15,Nagpur,Meera Kulkarni,P001,2,650,0.08,Corporate
+ORD01107,2025-08-25,Mumbai,Meera Kulkarni,P012,3,220,0.02,Retail Store
+ORD01108,2025-05-29,Kolhapur,Rohan Patil,P009,2,7800,0.08,Retail Store
+ORD01109,2025-10-14,Pune,Meera Kulkarni,P012,2,220,0.0,Retail Store
+ORD01110,2025-06-03,Pune,Sana Khan,P011,5,1250,0.15,Corporate
+ORD01111,2025-05-28,Pune,Aarav Shah,P007,1,2400,0.05,Retail Store
+ORD01112,2025-09-10,Kolhapur,Isha Deshmukh,P002,3,1850,0.1,Corporate
+ORD01113,2025-08-12,Pune,Rohan Patil,P014,1,390,0.15,Corporate
+ORD01114,2025-10-22,Kolhapur,Aarav Shah,P001,5,650,0.02,Online
+ORD01115,2025-06-13,Nashik,Meera Kulkarni,P008,5,1800,0.02,Online
+ORD01116,2025-05-20,Pune,Rohan Patil,P006,2,3200,0.1,Retail Store
+ORD01117,2025-09-29,Mumbai,Aarav Shah,P011,6,1250,0.05,Corporate
+ORD01118,2025-03-27,Nashik,Rohan Patil,P009,2,7800,0.1,Corporate
+ORD01119,2025-12-24,Mumbai,Aarav Shah,P012,2,220,0.1,Online
+ORD01120,2025-09-23,Nagpur,Rohan Patil,P005,2,14500,0.15,Online
+ORD01121,2025-02-22,Mumbai,Kabir Joshi,P004,1,950,0.05,Corporate
+ORD01122,2025-12-20,Nagpur,Isha Deshmukh,P014,8,390,0.0,Online
+ORD01123,2025-03-01,Nagpur,Rohan Patil,P014,1,390,0.0,Retail Store
+ORD01124,2025-12-20,Kolhapur,Kabir Joshi,P006,1,3200,0.15,Retail Store
+ORD01125,2025-03-30,Mumbai,Meera Kulkarni,P012,2,220,0.0,Corporate
+ORD01126,2025-03-14,Mumbai,Meera Kulkarni,P012,1,220,0.02,Online
+ORD01127,2025-08-06,Pune,Aarav Shah,P012,4,220,0.0,Retail Store
+ORD01128,2025-08-09,Kolhapur,Kabir Joshi,P001,1,650,0.0,Online
+ORD01129,2025-08-29,Pune,Rohan Patil,P002,6,1850,0.0,Corporate
+ORD01130,2025-01-06,Kolhapur,Meera Kulkarni,P013,1,160,0.0,Corporate
+ORD01131,2025-04-13,Pune,Meera Kulkarni,P003,3,1450,0.0,Corporate
+ORD01132,2025-05-23,Kolhapur,Sana Khan,P010,2,6200,0.02,Corporate
+ORD01133,2025-05-04,Kolhapur,Aarav Shah,P009,3,7800,0.0,Corporate
+ORD01134,2025-04-22,Mumbai,Kabir Joshi,P012,1,220,0.08,Online
+ORD01135,2025-02-20,Nashik,Sana Khan,P015,1,2100,0.15,Corporate
+ORD01136,2025-04-05,Mumbai,Rohan Patil,P008,3,1800,0.0,Retail Store
+ORD01137,2025-08-06,Pune,Rohan Patil,P004,2,950,0.12,Online
+ORD01138,2025-08-27,Nashik,Sana Khan,P002,2,1850,0.15,Retail Store
+ORD01139,2025-10-13,Nagpur,Aarav Shah,P012,1,220,0.1,Retail Store
+ORD01140,2025-05-26,Nagpur,Meera Kulkarni,P008,3,1800,0.08,Corporate
+ORD01141,2025-07-28,Mumbai,Aarav Shah,P005,10,14500,0.12,Retail Store
+ORD01142,2025-12-14,Pune,Isha Deshmukh,P006,1,3200,0.15,Retail Store
+ORD01143,2025-09-25,Mumbai,Isha Deshmukh,P011,3,1250,0.0,Retail Store
+ORD01144,2025-12-22,Pune,Rohan Patil,P010,8,6200,0.02,Online
+ORD01145,2025-06-23,Pune,Meera Kulkarni,P004,3,950,0.12,Retail Store
+ORD01146,2025-09-13,Nagpur,Rohan Patil,P005,4,14500,0.08,Retail Store
+ORD01147,2025-12-08,Kolhapur,Rohan Patil,P010,8,6200,0.15,Online
+ORD01148,2025-08-21,Nagpur,Meera Kulkarni,P002,1,1850,0.15,Corporate
+ORD01149,2025-03-10,Pune,Isha Deshmukh,P001,1,650,0.0,Corporate
+ORD01150,2025-01-14,Mumbai,Rohan Patil,P003,2,1450,0.1,Corporate
+ORD01151,2025-11-16,Nagpur,Meera Kulkarni,P002,4,1850,0.15,Retail Store
+ORD01152,2025-12-05,Kolhapur,Rohan Patil,P008,2,1800,0.08,Corporate
+ORD01153,2025-10-07,Nagpur,Aarav Shah,P001,8,650,0.0,Retail Store
+ORD01154,2025-08-19,Nagpur,Aarav Shah,P006,5,3200,0.15,Online
+ORD01155,2025-04-01,Mumbai,Isha Deshmukh,P009,3,7800,0.08,Retail Store
+ORD01156,2025-03-10,Pune,Kabir Joshi,P005,3,14500,0.15,Corporate
+ORD01157,2025-09-09,Nagpur,Kabir Joshi,P011,3,1250,0.15,Online
+ORD01158,2025-09-17,Kolhapur,Isha Deshmukh,P001,2,650,0.15,Corporate
+ORD01159,2025-12-13,Nashik,Aarav Shah,P006,4,3200,0.08,Online
+ORD01160,2025-10-30,Nashik,Sana Khan,P001,1,650,0.1,Corporate
+ORD01161,2025-01-14,Nagpur,Aarav Shah,P013,5,160,0.1,Retail Store
+ORD01162,2025-06-26,Mumbai,Meera Kulkarni,P006,2,3200,0.0,Online
+ORD01163,2025-11-28,Nashik,Aarav Shah,P005,3,14500,0.0,Retail Store
+ORD01164,2025-03-28,Nagpur,Sana Khan,P001,2,650,0.0,Retail Store
+ORD01165,2025-10-18,Pune,Sana Khan,P009,6,7800,0.08,Retail Store
+ORD01166,2025-10-29,Kolhapur,Isha Deshmukh,P001,10,650,0.12,Retail Store
+ORD01167,2025-10-21,Mumbai,Rohan Patil,P002,4,1850,0.0,Retail Store
+ORD01168,2025-09-15,Mumbai,Kabir Joshi,P013,4,160,0.1,Retail Store
+ORD01169,2025-07-06,Kolhapur,Meera Kulkarni,P007,1,2400,0.0,Retail Store
+ORD01170,2025-05-16,Mumbai,Kabir Joshi,P001,1,650,0.12,Corporate
+ORD01171,2025-02-17,Kolhapur,Rohan Patil,P012,5,220,0.0,Retail Store
+ORD01172,2025-02-04,Nagpur,Meera Kulkarni,P010,4,6200,0.15,Retail Store
+ORD01173,2025-02-09,Nagpur,Sana Khan,P011,4,1250,0.08,Corporate
+ORD01174,2025-06-10,Kolhapur,Kabir Joshi,P004,2,950,0.08,Retail Store
+ORD01175,2025-12-10,Kolhapur,Meera Kulkarni,P013,2,160,0.0,Corporate
+ORD01176,2025-09-13,Nashik,Sana Khan,P004,3,950,0.15,Corporate
+ORD01177,2025-11-11,Kolhapur,Sana Khan,P014,4,390,0.12,Corporate
+ORD01178,2025-01-31,Mumbai,Meera Kulkarni,P009,1,7800,0.15,Online
+ORD01179,2025-12-17,Nagpur,Rohan Patil,P013,2,160,0.12,Online
+ORD01180,2025-11-21,Nashik,Sana Khan,P004,5,950,0.08,Online
+ORD01181,2025-05-12,Mumbai,Aarav Shah,P011,3,1250,0.12,Online
+ORD01182,2025-04-09,Nagpur,Isha Deshmukh,P001,1,650,0.08,Corporate
+ORD01183,2025-08-12,Mumbai,Meera Kulkarni,P007,3,2400,0.0,Retail Store
+ORD01184,2025-03-11,Kolhapur,Meera Kulkarni,P001,1,650,0.08,Corporate
+ORD01185,2025-01-22,Pune,Aarav Shah,P012,2,220,0.0,Retail Store
+ORD01186,2025-11-05,Nashik,Sana Khan,P005,5,14500,0.12,Corporate
+ORD01187,2025-02-16,Mumbai,Aarav Shah,P007,6,2400,0.02,Corporate
+ORD01188,2025-09-14,Nagpur,Aarav Shah,P015,1,2100,0.08,Online
+ORD01189,2025-11-04,Nashik,Kabir Joshi,P002,4,1850,0.1,Corporate
+ORD01190,2025-07-19,Nagpur,Meera Kulkarni,P013,4,160,0.05,Online
+ORD01191,2025-02-24,Nagpur,Isha Deshmukh,P003,1,1450,0.08,Retail Store
+ORD01192,2025-10-29,Pune,Rohan Patil,P001,2,650,0.1,Corporate
+ORD01193,2025-08-05,Mumbai,Rohan Patil,P008,3,1800,0.08,Retail Store
+ORD01194,2025-07-08,Pune,Sana Khan,P014,2,390,0.0,Corporate
+ORD01195,2025-05-03,Nashik,Sana Khan,P005,3,14500,0.08,Online
+ORD01196,2025-10-01,Nagpur,Aarav Shah,P014,1,390,0.15,Retail Store
+ORD01197,2025-05-11,Nashik,Meera Kulkarni,P005,1,14500,0.05,Online
+ORD01198,2025-08-13,Pune,Rohan Patil,P011,2,1250,0.12,Online
+ORD01199,2025-09-09,Nagpur,Aarav Shah,P008,4,1800,0.1,Online
+ORD01200,2025-12-24,Nagpur,Kabir Joshi,P005,2,14500,0.1,Corporate
+ORD01201,2025-10-08,Pune,Sana Khan,P012,2,220,0.0,Corporate
+ORD01202,2025-04-05,Pune,Isha Deshmukh,P011,2,1250,0.02,Online
+ORD01203,2025-11-18,Pune,Meera Kulkarni,P005,2,14500,0.0,Online
+ORD01204,2025-09-22,Kolhapur,Sana Khan,P012,8,220,0.02,Retail Store
+ORD01205,2025-06-13,Nashik,Meera Kulkarni,P008,2,1800,0.02,Corporate
+ORD01206,2025-10-31,Mumbai,Aarav Shah,P014,2,390,0.08,Retail Store
+ORD01207,2025-07-08,Kolhapur,Meera Kulkarni,P003,2,1450,0.12,Online
+ORD01208,2025-01-12,Pune,Isha Deshmukh,P015,3,2100,0.05,Online
+ORD01209,2025-05-15,Nagpur,Kabir Joshi,P012,5,220,0.0,Retail Store
+ORD01210,2025-11-04,Mumbai,Kabir Joshi,P005,1,14500,0.1,Online
+ORD01211,2025-01-08,Nagpur,Aarav Shah,P012,2,220,0.15,Online
+ORD01212,2025-04-15,Nashik,Sana Khan,P004,6,950,0.08,Retail Store
+ORD01213,2025-07-15,Kolhapur,Meera Kulkarni,P003,2,1450,0.05,Retail Store
+ORD01214,2025-12-13,Mumbai,Aarav Shah,P004,2,950,0.12,Retail Store
+ORD01215,2025-05-15,Nashik,Kabir Joshi,P004,3,950,0.05,Corporate
+ORD01216,2025-11-28,Mumbai,Rohan Patil,P008,1,1800,0.15,Corporate
+ORD01217,2025-07-23,Nagpur,Sana Khan,P011,1,1250,0.12,Corporate
+ORD01218,2025-05-12,Pune,Rohan Patil,P002,1,1850,0.0,Online
+ORD01219,2025-08-30,Pune,Rohan Patil,P015,2,2100,0.0,Corporate
+ORD01220,2025-11-14,Nashik,Meera Kulkarni,P007,2,2400,0.12,Corporate
+ORD01221,2025-01-22,Kolhapur,Isha Deshmukh,P010,1,6200,0.02,Retail Store
+ORD01222,2025-08-28,Mumbai,Rohan Patil,P003,1,1450,0.12,Online
+ORD01223,2025-06-10,Nashik,Sana Khan,P001,8,650,0.15,Retail Store
+ORD01224,2025-08-09,Kolhapur,Rohan Patil,P005,6,14500,0.08,Corporate
+ORD01225,2025-06-10,Nagpur,Meera Kulkarni,P007,5,2400,0.1,Corporate
+ORD01226,2025-12-03,Mumbai,Meera Kulkarni,P011,4,1250,0.0,Online
+ORD01227,2025-04-28,Mumbai,Sana Khan,P003,1,1450,0.08,Retail Store
+ORD01228,2025-08-12,Pune,Isha Deshmukh,P002,10,1850,0.15,Retail Store
+ORD01229,2025-12-30,Pune,Sana Khan,P009,2,7800,0.15,Online
+ORD01230,2025-03-05,Mumbai,Meera Kulkarni,P006,1,3200,0.08,Corporate
+ORD01231,2025-09-18,Kolhapur,Aarav Shah,P014,1,390,0.05,Corporate
+ORD01232,2025-10-20,Mumbai,Isha Deshmukh,P003,2,1450,0.0,Corporate
+ORD01233,2025-02-18,Pune,Isha Deshmukh,P015,2,2100,0.08,Retail Store
+ORD01234,2025-10-30,Mumbai,Aarav Shah,P015,8,2100,0.1,Online
+ORD01235,2025-08-24,Nagpur,Sana Khan,P014,3,390,0.15,Retail Store
+ORD01236,2025-11-01,Kolhapur,Isha Deshmukh,P011,1,1250,0.0,Retail Store
+ORD01237,2025-10-19,Nashik,Rohan Patil,P003,1,1450,0.0,Online
+ORD01238,2025-02-06,Pune,Isha Deshmukh,P009,8,7800,0.12,Retail Store
+ORD01239,2025-04-02,Pune,Aarav Shah,P004,8,950,0.12,Online
+ORD01240,2025-03-25,Mumbai,Aarav Shah,P007,4,2400,0.08,Retail Store
+ORD01241,2025-09-09,Kolhapur,Meera Kulkarni,P013,2,160,0.08,Retail Store
+ORD01242,2025-12-07,Nagpur,Isha Deshmukh,P002,5,1850,0.05,Retail Store
+ORD01243,2025-09-01,Pune,Isha Deshmukh,P005,3,14500,0.12,Retail Store
+ORD01244,2025-11-11,Pune,Aarav Shah,P003,2,1450,0.12,Corporate
+ORD01245,2025-06-24,Nagpur,Kabir Joshi,P008,3,1800,0.02,Corporate
+ORD01246,2025-11-28,Nagpur,Aarav Shah,P009,1,7800,0.15,Retail Store
+ORD01247,2025-06-03,Mumbai,Kabir Joshi,P003,10,1450,0.08,Retail Store
+ORD01248,2025-06-01,Pune,Kabir Joshi,P010,1,6200,0.0,Online
+ORD01249,2025-09-19,Kolhapur,Rohan Patil,P007,2,2400,0.15,Retail Store
+ORD01250,2025-05-11,Pune,Sana Khan,P010,1,6200,0.0,Corporate
+ORD01251,2025-08-25,Pune,Aarav Shah,P003,4,1450,0.12,Retail Store
+ORD01252,2025-12-27,Nagpur,Kabir Joshi,P005,2,14500,0.15,Retail Store
+ORD01253,2025-06-24,Mumbai,Meera Kulkarni,P015,5,2100,0.02,Online
+ORD01254,2025-11-06,Nagpur,Kabir Joshi,P005,5,14500,0.0,Online
+ORD01255,2025-01-03,Nagpur,Isha Deshmukh,P007,1,2400,0.02,Corporate
+ORD01256,2025-07-27,Nashik,Kabir Joshi,P014,3,390,0.15,Corporate
+ORD01257,2025-07-04,Nashik,Aarav Shah,P012,3,220,0.12,Online
+ORD01258,2025-03-11,Mumbai,Aarav Shah,P001,1,650,0.0,Online
+ORD01259,2025-09-04,Nagpur,Sana Khan,P011,1,1250,0.05,Corporate
+ORD01260,2025-04-08,Mumbai,Isha Deshmukh,P002,2,1850,0.15,Retail Store
+ORD01261,2025-01-12,Nagpur,Isha Deshmukh,P002,1,1850,0.02,Retail Store
+ORD01262,2025-01-11,Mumbai,Rohan Patil,P014,2,390,0.05,Corporate
+ORD01263,2025-07-20,Nagpur,Isha Deshmukh,P001,2,650,0.0,Retail Store
+ORD01264,2025-10-24,Pune,Isha Deshmukh,P010,4,6200,0.08,Retail Store
+ORD01265,2025-09-06,Mumbai,Sana Khan,P009,3,7800,0.15,Online
+ORD01266,2025-09-28,Kolhapur,Aarav Shah,P001,2,650,0.1,Retail Store
+ORD01267,2025-11-28,Nagpur,Kabir Joshi,P007,5,2400,0.0,Corporate
+ORD01268,2025-06-27,Mumbai,Rohan Patil,P008,3,1800,0.0,Corporate
+ORD01269,2025-04-09,Kolhapur,Meera Kulkarni,P008,2,1800,0.05,Corporate
+ORD01270,2025-12-17,Mumbai,Rohan Patil,P006,6,3200,0.15,Corporate
+ORD01271,2025-12-31,Nagpur,Meera Kulkarni,P007,8,2400,0.1,Corporate
+ORD01272,2025-04-17,Nagpur,Meera Kulkarni,P005,3,14500,0.0,Online
+ORD01273,2025-04-13,Nagpur,Isha Deshmukh,P003,3,1450,0.0,Retail Store
+ORD01274,2025-05-01,Nashik,Rohan Patil,P004,3,950,0.0,Retail Store
+ORD01275,2025-12-13,Pune,Rohan Patil,P003,1,1450,0.0,Retail Store
+ORD01276,2025-02-28,Nagpur,Rohan Patil,P010,1,6200,0.05,Retail Store
+ORD01277,2025-07-01,Mumbai,Sana Khan,P013,1,160,0.08,Corporate
+ORD01278,2025-11-06,Nagpur,Isha Deshmukh,P011,1,1250,0.0,Online
+ORD01279,2025-02-24,Kolhapur,Aarav Shah,P013,3,160,0.0,Corporate
+ORD01280,2025-02-23,Nashik,Meera Kulkarni,P003,3,1450,0.05,Corporate
+ORD01281,2025-05-30,Pune,Meera Kulkarni,P012,2,220,0.15,Corporate
+ORD01282,2025-07-06,Mumbai,Isha Deshmukh,P006,4,3200,0.0,Retail Store
+ORD01283,2025-01-04,Nashik,Rohan Patil,P004,5,950,0.15,Corporate
+ORD01284,2025-03-29,Nashik,Sana Khan,P002,1,1850,0.12,Corporate
+ORD01285,2025-05-06,Mumbai,Meera Kulkarni,P003,4,1450,0.12,Retail Store
+ORD01286,2025-07-31,Kolhapur,Sana Khan,P015,2,2100,0.15,Retail Store
+ORD01287,2025-01-16,Kolhapur,Aarav Shah,P008,1,1800,0.0,Online
+ORD01288,2025-06-23,Nagpur,Aarav Shah,P006,2,3200,0.02,Retail Store
+ORD01289,2025-01-19,Kolhapur,Aarav Shah,P011,6,1250,0.02,Corporate
+ORD01290,2025-12-05,Nagpur,Isha Deshmukh,P015,2,2100,0.08,Corporate
+ORD01291,2025-12-25,Nashik,Aarav Shah,P009,5,7800,0.1,Retail Store
+ORD01292,2025-09-28,Nagpur,Sana Khan,P010,6,6200,0.12,Online
+ORD01293,2025-10-06,Nashik,Sana Khan,P010,4,6200,0.15,Retail Store
+ORD01294,2025-04-12,Kolhapur,Rohan Patil,P015,2,2100,0.0,Retail Store
+ORD01295,2025-03-06,Mumbai,Aarav Shah,P009,10,7800,0.08,Corporate
+ORD01296,2025-10-10,Pune,Aarav Shah,P005,2,14500,0.02,Corporate
+ORD01297,2025-10-31,Nagpur,Kabir Joshi,P005,1,14500,0.08,Online
+ORD01298,2025-01-31,Pune,Aarav Shah,P014,2,390,0.1,Corporate
+ORD01299,2025-03-05,Nagpur,Rohan Patil,P008,1,1800,0.0,Online
+ORD01300,2025-10-25,Nashik,Rohan Patil,P010,3,6200,0.05,Retail Store
+ORD01301,2025-12-08,Nagpur,Kabir Joshi,P013,4,160,0.02,Corporate
+ORD01302,2025-05-07,Nashik,Isha Deshmukh,P002,2,1850,0.05,Online
+ORD01303,2025-03-17,Pune,Aarav Shah,P012,2,220,0.12,Online
+ORD01304,2025-08-06,Nagpur,Aarav Shah,P015,1,2100,0.05,Retail Store
+ORD01305,2025-12-13,Nashik,Kabir Joshi,P009,2,7800,0.12,Retail Store
+ORD01306,2025-11-22,Nagpur,Meera Kulkarni,P007,10,2400,0.15,Online
+ORD01307,2025-09-16,Mumbai,Sana Khan,P003,2,1450,0.15,Corporate
+ORD01308,2025-09-28,Nagpur,Aarav Shah,P002,3,1850,0.15,Corporate
+ORD01309,2025-03-22,Kolhapur,Isha Deshmukh,P009,2,7800,0.0,Online
+ORD01310,2025-03-03,Kolhapur,Meera Kulkarni,P006,3,3200,0.0,Online
+ORD01311,2025-07-10,Nashik,Isha Deshmukh,P005,10,14500,0.08,Online
+ORD01312,2025-03-15,Pune,Rohan Patil,P003,4,1450,0.12,Retail Store
+ORD01313,2025-04-21,Pune,Aarav Shah,P003,4,1450,0.15,Corporate
+ORD01314,2025-06-28,Nagpur,Kabir Joshi,P002,5,1850,0.12,Retail Store
+ORD01315,2025-10-17,Nagpur,Sana Khan,P008,6,1800,0.12,Corporate
+ORD01316,2025-03-09,Nagpur,Sana Khan,P013,1,160,0.15,Retail Store
+ORD01317,2025-03-18,Kolhapur,Sana Khan,P014,3,390,0.0,Corporate
+ORD01318,2025-07-29,Nashik,Kabir Joshi,P007,1,2400,0.12,Online
+ORD01319,2025-12-10,Pune,Meera Kulkarni,P015,2,2100,0.08,Corporate
+ORD01320,2025-01-13,Kolhapur,Sana Khan,P010,3,6200,0.08,Online
+ORD01321,2025-11-26,Kolhapur,Kabir Joshi,P009,1,7800,0.0,Online
+ORD01322,2025-09-01,Kolhapur,Meera Kulkarni,P009,5,7800,0.0,Online
+ORD01323,2025-05-21,Pune,Kabir Joshi,P013,1,160,0.15,Corporate
+ORD01324,2025-06-14,Pune,Rohan Patil,P007,3,2400,0.15,Retail Store
+ORD01325,2025-04-03,Nagpur,Rohan Patil,P007,1,2400,0.1,Online
+ORD01326,2025-02-28,Mumbai,Meera Kulkarni,P002,2,1850,0.08,Retail Store
+ORD01327,2025-02-15,Mumbai,Aarav Shah,P003,2,1450,0.12,Corporate
+ORD01328,2025-06-16,Nashik,Isha Deshmukh,P003,1,1450,0.0,Online
+ORD01329,2025-06-13,Nashik,Isha Deshmukh,P003,2,1450,0.1,Online
+ORD01330,2025-01-27,Nagpur,Kabir Joshi,P004,1,950,0.05,Corporate
+ORD01331,2025-07-17,Nagpur,Kabir Joshi,P002,1,1850,0.1,Retail Store
+ORD01332,2025-02-03,Pune,Rohan Patil,P008,1,1800,0.05,Corporate
+ORD01333,2025-10-28,Nashik,Kabir Joshi,P011,1,1250,0.02,Retail Store
+ORD01334,2025-08-17,Mumbai,Rohan Patil,P002,5,1850,0.05,Corporate
+ORD01335,2025-03-28,Kolhapur,Isha Deshmukh,P013,1,160,0.12,Online
+ORD01336,2025-01-01,Mumbai,Aarav Shah,P014,2,390,0.08,Online
+ORD01337,2025-09-04,Nashik,Sana Khan,P005,3,14500,0.12,Online
+ORD01338,2025-10-27,Mumbai,Sana Khan,P014,2,390,0.0,Corporate
+ORD01339,2025-10-16,Pune,Meera Kulkarni,P002,2,1850,0.12,Corporate
+ORD01340,2025-10-12,Kolhapur,Kabir Joshi,P005,5,14500,0.05,Retail Store
+ORD01341,2025-12-16,Nashik,Meera Kulkarni,P006,3,3200,0.15,Corporate
+ORD01342,2025-06-14,Pune,Sana Khan,P006,1,3200,0.1,Online
+ORD01343,2025-11-27,Pune,Aarav Shah,P015,1,2100,0.15,Corporate
+ORD01344,2025-03-30,Nagpur,Kabir Joshi,P007,3,2400,0.15,Online
+ORD01345,2025-11-29,Nagpur,Sana Khan,P011,1,1250,0.0,Online
+ORD01346,2025-06-30,Nagpur,Meera Kulkarni,P014,2,390,0.1,Corporate
+ORD01347,2025-01-05,Nagpur,Aarav Shah,P002,2,1850,0.05,Online
+ORD01348,2025-01-11,Mumbai,Aarav Shah,P013,1,160,0.1,Corporate
+ORD01349,2025-11-17,Mumbai,Isha Deshmukh,P005,4,14500,0.05,Retail Store
+ORD01350,2025-01-19,Pune,Meera Kulkarni,P005,2,14500,0.05,Corporate
+ORD01351,2025-07-22,Mumbai,Kabir Joshi,P002,5,1850,0.15,Online
+ORD01352,2025-12-04,Pune,Kabir Joshi,P012,3,220,0.02,Online
+ORD01353,2025-02-03,Kolhapur,Sana Khan,P003,1,1450,0.05,Retail Store
+ORD01354,2025-04-09,Kolhapur,Isha Deshmukh,P014,3,390,0.08,Online
+ORD01355,2025-08-07,Nashik,Isha Deshmukh,P011,3,1250,0.0,Retail Store
+ORD01356,2025-05-21,Nagpur,Rohan Patil,P002,3,1850,0.15,Corporate
+ORD01357,2025-01-23,Nashik,Isha Deshmukh,P015,3,2100,0.0,Corporate
+ORD01358,2025-08-18,Nashik,Aarav Shah,P006,1,3200,0.05,Corporate
+ORD01359,2025-01-13,Pune,Meera Kulkarni,P012,1,220,0.12,Online
+ORD01360,2025-03-26,Pune,Isha Deshmukh,P006,2,3200,0.0,Retail Store
+ORD01361,2025-01-13,Nashik,Meera Kulkarni,P010,4,6200,0.1,Online
+ORD01362,2025-08-31,Nashik,Kabir Joshi,P004,8,950,0.0,Online
+ORD01363,2025-02-07,Pune,Sana Khan,P013,3,160,0.15,Retail Store
+ORD01364,2025-10-24,Pune,Isha Deshmukh,P002,1,1850,0.0,Retail Store
+ORD01365,2025-12-22,Nagpur,Aarav Shah,P002,4,1850,0.0,Retail Store
+ORD01366,2025-11-09,Pune,Kabir Joshi,P011,2,1250,0.0,Online
+ORD01367,2025-05-31,Kolhapur,Isha Deshmukh,P014,2,390,0.0,Online
+ORD01368,2025-11-03,Nagpur,Isha Deshmukh,P013,3,160,0.0,Retail Store
+ORD01369,2025-08-08,Nashik,Sana Khan,P015,3,2100,0.0,Corporate
+ORD01370,2025-01-14,Pune,Aarav Shah,P008,2,1800,0.05,Online
+ORD01371,2025-11-01,Kolhapur,Meera Kulkarni,P012,1,220,0.05,Corporate
+ORD01372,2025-09-18,Kolhapur,Isha Deshmukh,P005,2,14500,0.15,Online
+ORD01373,2025-05-05,Mumbai,Rohan Patil,P003,4,1450,0.0,Corporate
+ORD01374,2025-08-12,Nashik,Kabir Joshi,P009,8,7800,0.1,Corporate
+ORD01375,2025-03-16,Nashik,Rohan Patil,P003,2,1450,0.1,Online
+ORD01376,2025-09-23,Pune,Meera Kulkarni,P010,3,6200,0.02,Corporate
+ORD01377,2025-10-14,Mumbai,Meera Kulkarni,P014,1,390,0.1,Corporate
+ORD01378,2025-04-14,Nagpur,Sana Khan,P013,1,160,0.05,Corporate
+ORD01379,2025-08-28,Kolhapur,Rohan Patil,P010,3,6200,0.1,Retail Store
+ORD01380,2025-06-18,Nagpur,Meera Kulkarni,P003,1,1450,0.0,Online
+ORD01381,2025-11-24,Kolhapur,Meera Kulkarni,P004,3,950,0.15,Online
+ORD01382,2025-09-04,Nagpur,Meera Kulkarni,P012,4,220,0.1,Retail Store
+ORD01383,2025-04-05,Pune,Aarav Shah,P014,10,390,0.1,Retail Store
+ORD01384,2025-01-16,Nagpur,Meera Kulkarni,P009,1,7800,0.08,Corporate
+ORD01385,2025-10-27,Pune,Meera Kulkarni,P015,4,2100,0.0,Online
+ORD01386,2025-05-26,Mumbai,Rohan Patil,P003,1,1450,0.08,Corporate
+ORD01387,2025-05-06,Nashik,Aarav Shah,P003,1,1450,0.02,Online
+ORD01388,2025-12-13,Nashik,Meera Kulkarni,P003,2,1450,0.0,Retail Store
+ORD01389,2025-08-22,Mumbai,Kabir Joshi,P004,2,950,0.1,Corporate
+ORD01390,2025-08-11,Mumbai,Meera Kulkarni,P015,3,2100,0.0,Online
+ORD01391,2025-04-09,Nashik,Kabir Joshi,P009,2,7800,0.1,Retail Store
+ORD01392,2025-11-22,Kolhapur,Rohan Patil,P004,6,950,0.05,Online
+ORD01393,2025-06-17,Mumbai,Kabir Joshi,P004,1,950,0.08,Corporate
+ORD01394,2025-09-08,Kolhapur,Aarav Shah,P004,3,950,0.15,Online
+ORD01395,2025-09-18,Nagpur,Kabir Joshi,P007,4,2400,0.1,Retail Store
+ORD01396,2025-04-02,Nagpur,Isha Deshmukh,P006,3,3200,0.15,Retail Store
+ORD01397,2025-10-25,Mumbai,Meera Kulkarni,P007,3,2400,0.0,Online
+ORD01398,2025-08-20,Nashik,Isha Deshmukh,P014,1,390,0.05,Retail Store
+ORD01399,2025-10-20,Nashik,Kabir Joshi,P003,6,1450,0.1,Online
+ORD01400,2025-03-10,Kolhapur,Rohan Patil,P013,1,160,0.15,Online
+ORD01401,2025-10-26,Nagpur,Isha Deshmukh,P001,2,650,0.1,Retail Store
+ORD01402,2025-08-10,Nashik,Rohan Patil,P007,2,2400,0.15,Retail Store
+ORD01403,2025-01-13,Pune,Rohan Patil,P003,2,1450,0.08,Online
+ORD01404,2025-05-31,Nashik,Meera Kulkarni,P014,2,390,0.0,Online
+ORD01405,2025-03-02,Nashik,Meera Kulkarni,P002,2,1850,0.05,Corporate
+ORD01406,2025-06-18,Mumbai,Sana Khan,P005,2,14500,0.08,Corporate
+ORD01407,2025-03-12,Pune,Rohan Patil,P014,4,390,0.08,Retail Store
+ORD01408,2025-06-27,Kolhapur,Sana Khan,P013,10,160,0.12,Online
+ORD01409,2025-08-30,Nagpur,Meera Kulkarni,P011,2,1250,0.02,Online
+ORD01410,2025-04-18,Nagpur,Rohan Patil,P008,1,1800,0.15,Online
+ORD01411,2025-06-10,Mumbai,Isha Deshmukh,P014,1,390,0.12,Retail Store
+ORD01412,2025-10-13,Nashik,Sana Khan,P001,2,650,0.02,Online
+ORD01413,2025-09-13,Nashik,Meera Kulkarni,P013,3,160,0.1,Retail Store
+ORD01414,2025-08-06,Nashik,Kabir Joshi,P011,4,1250,0.08,Online
+ORD01415,2025-10-18,Mumbai,Rohan Patil,P013,1,160,0.02,Corporate
+ORD01416,2025-11-19,Nagpur,Meera Kulkarni,P013,3,160,0.12,Retail Store
+ORD01417,2025-02-02,Pune,Rohan Patil,P009,2,7800,0.15,Corporate
+ORD01418,2025-08-20,Mumbai,Aarav Shah,P011,5,1250,0.0,Corporate
+ORD01419,2025-10-11,Pune,Meera Kulkarni,P003,1,1450,0.15,Online
+ORD01420,2025-02-05,Mumbai,Meera Kulkarni,P015,8,2100,0.08,Retail Store
+ORD01421,2025-12-04,Nashik,Kabir Joshi,P009,1,7800,0.0,Online
+ORD01422,2025-03-29,Nagpur,Meera Kulkarni,P006,5,3200,0.12,Online
+ORD01423,2025-03-08,Nagpur,Meera Kulkarni,P009,2,7800,0.0,Online
+ORD01424,2025-04-16,Mumbai,Kabir Joshi,P005,2,14500,0.15,Corporate
+ORD01425,2025-06-08,Nashik,Meera Kulkarni,P010,1,6200,0.15,Online
+ORD01426,2025-03-15,Kolhapur,Meera Kulkarni,P008,1,1800,0.12,Corporate
+ORD01427,2025-06-18,Nagpur,Isha Deshmukh,P015,3,2100,0.15,Corporate
+ORD01428,2025-01-21,Nashik,Sana Khan,P012,1,220,0.15,Corporate
+ORD01429,2025-06-02,Nagpur,Meera Kulkarni,P007,3,2400,0.02,Online
+ORD01430,2025-11-13,Mumbai,Sana Khan,P012,2,220,0.12,Corporate
+ORD01431,2025-02-18,Mumbai,Meera Kulkarni,P007,3,2400,0.0,Retail Store
+ORD01432,2025-11-18,Mumbai,Isha Deshmukh,P009,1,7800,0.0,Retail Store
+ORD01433,2025-10-11,Pune,Kabir Joshi,P002,10,1850,0.0,Retail Store
+ORD01434,2025-07-29,Kolhapur,Aarav Shah,P008,1,1800,0.05,Retail Store
+ORD01435,2025-01-14,Nagpur,Rohan Patil,P002,3,1850,0.15,Corporate
+ORD01436,2025-07-24,Pune,Rohan Patil,P014,1,390,0.0,Online
+ORD01437,2025-12-30,Nagpur,Isha Deshmukh,P015,1,2100,0.15,Online
+ORD01438,2025-02-12,Mumbai,Isha Deshmukh,P009,3,7800,0.15,Retail Store
+ORD01439,2025-03-24,Mumbai,Rohan Patil,P003,5,1450,0.0,Online
+ORD01440,2025-10-01,Pune,Sana Khan,P012,2,220,0.0,Retail Store
+ORD01441,2025-03-20,Pune,Sana Khan,P008,2,1800,0.05,Corporate
+ORD01442,2025-04-21,Nagpur,Sana Khan,P008,3,1800,0.0,Retail Store
+ORD01443,2025-08-16,Nagpur,Meera Kulkarni,P001,3,650,0.0,Online
+ORD01444,2025-07-11,Pune,Isha Deshmukh,P015,1,2100,0.0,Online
+ORD01445,2025-01-08,Mumbai,Aarav Shah,P006,4,3200,0.0,Corporate
+ORD01446,2025-03-27,Kolhapur,Aarav Shah,P012,1,220,0.12,Retail Store
+ORD01447,2025-06-15,Kolhapur,Isha Deshmukh,P009,3,7800,0.05,Retail Store
+ORD01448,2025-03-03,Nashik,Meera Kulkarni,P004,1,950,0.1,Online
+ORD01449,2025-07-25,Mumbai,Isha Deshmukh,P011,2,1250,0.12,Online
+ORD01450,2025-02-03,Pune,Aarav Shah,P011,4,1250,0.1,Online
+ORD01451,2025-07-30,Pune,Sana Khan,P005,4,14500,0.15,Corporate
+ORD01452,2025-10-19,Kolhapur,Rohan Patil,P003,1,1450,0.0,Corporate
+ORD01453,2025-12-23,Nashik,Meera Kulkarni,P007,3,2400,0.02,Corporate
+ORD01454,2025-12-19,Pune,Rohan Patil,P006,8,3200,0.15,Online
+ORD01455,2025-11-08,Kolhapur,Sana Khan,P015,3,2100,0.12,Corporate
+ORD01456,2025-04-30,Mumbai,Aarav Shah,P009,3,7800,0.0,Corporate
+ORD01457,2025-03-05,Mumbai,Kabir Joshi,P005,1,14500,0.12,Online
+ORD01458,2025-01-31,Mumbai,Meera Kulkarni,P003,2,1450,0.08,Retail Store
+ORD01459,2025-04-15,Nashik,Meera Kulkarni,P011,1,1250,0.15,Retail Store
+ORD01460,2025-06-12,Kolhapur,Isha Deshmukh,P011,4,1250,0.0,Corporate
+ORD01461,2025-05-28,Nashik,Meera Kulkarni,P013,1,160,0.1,Online
+ORD01462,2025-10-04,Mumbai,Kabir Joshi,P001,6,650,0.05,Retail Store
+ORD01463,2025-09-24,Pune,Isha Deshmukh,P006,1,3200,0.0,Online
+ORD01464,2025-04-09,Mumbai,Meera Kulkarni,P001,3,650,0.02,Online
+ORD01465,2025-03-30,Mumbai,Kabir Joshi,P010,2,6200,0.05,Online
+ORD01466,2025-08-07,Mumbai,Meera Kulkarni,P012,2,220,0.02,Retail Store
+ORD01467,2025-04-01,Kolhapur,Isha Deshmukh,P010,1,6200,0.08,Corporate
+ORD01468,2025-04-14,Pune,Rohan Patil,P005,5,14500,0.15,Retail Store
+ORD01469,2025-07-13,Kolhapur,Kabir Joshi,P003,2,1450,0.12,Corporate
+ORD01470,2025-08-10,Pune,Isha Deshmukh,P013,1,160,0.15,Retail Store
+ORD01471,2025-02-12,Kolhapur,Kabir Joshi,P013,6,160,0.08,Online
+ORD01472,2025-10-11,Nagpur,Rohan Patil,P012,1,220,0.12,Retail Store
+ORD01473,2025-05-26,Pune,Rohan Patil,P007,3,2400,0.15,Online
+ORD01474,2025-08-29,Pune,Aarav Shah,P004,1,950,0.05,Corporate
+ORD01475,2025-07-11,Nagpur,Sana Khan,P008,2,1800,0.12,Retail Store
+ORD01476,2025-07-16,Nagpur,Aarav Shah,P008,2,1800,0.0,Online
+ORD01477,2025-07-17,Nagpur,Rohan Patil,P015,3,2100,0.05,Corporate
+ORD01478,2025-06-28,Pune,Sana Khan,P009,3,7800,0.1,Retail Store
+ORD01479,2025-08-06,Pune,Rohan Patil,P012,1,220,0.15,Corporate
+ORD01480,2025-12-28,Nashik,Kabir Joshi,P011,1,1250,0.02,Retail Store
+ORD01481,2025-12-15,Pune,Aarav Shah,P003,1,1450,0.02,Online
+ORD01482,2025-11-26,Kolhapur,Aarav Shah,P012,6,220,0.12,Corporate
+ORD01483,2025-04-07,Nashik,Sana Khan,P015,2,2100,0.12,Retail Store
+ORD01484,2025-09-14,Kolhapur,Rohan Patil,P009,3,7800,0.12,Corporate
+ORD01485,2025-07-30,Pune,Sana Khan,P013,5,160,0.0,Corporate
+ORD01486,2025-06-26,Nagpur,Sana Khan,P014,1,390,0.05,Retail Store
+ORD01487,2025-01-04,Pune,Aarav Shah,P003,4,1450,0.0,Corporate
+ORD01488,2025-08-02,Nagpur,Meera Kulkarni,P009,2,7800,0.08,Online
+ORD01489,2025-07-11,Nagpur,Meera Kulkarni,P003,3,1450,0.05,Corporate
+ORD01490,2025-02-26,Mumbai,Meera Kulkarni,P008,3,1800,0.05,Online
+ORD01491,2025-04-04,Nagpur,Isha Deshmukh,P013,4,160,0.08,Corporate
+ORD01492,2025-11-16,Pune,Rohan Patil,P002,5,1850,0.02,Online
+ORD01493,2025-07-13,Pune,Kabir Joshi,P002,1,1850,0.1,Online
+ORD01494,2025-09-02,Pune,Aarav Shah,P008,3,1800,0.0,Retail Store
+ORD01495,2025-01-04,Pune,Meera Kulkarni,P011,3,1250,0.0,Corporate
+ORD01496,2025-01-04,Nagpur,Isha Deshmukh,P007,3,2400,0.08,Retail Store
+ORD01497,2025-11-06,Nashik,Meera Kulkarni,P007,2,2400,0.1,Retail Store
+ORD01498,2025-12-07,Nashik,Rohan Patil,P007,2,2400,0.0,Online
+ORD01499,2025-01-02,Mumbai,Aarav Shah,P008,5,1800,0.12,Corporate
+ORD01500,2025-03-04,Nashik,Isha Deshmukh,P014,2,390,0.05,Corporate
